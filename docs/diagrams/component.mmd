@@ -1,0 +1,15 @@
+flowchart LR
+    H["index.html<br/>Semantic English baseline"] --> CSS["styles.css<br/>Responsive accessible presentation"]
+    H --> D["content.js<br/>EN / RU / KK content data"]
+    H --> A["app.js<br/>Behavior controller"]
+    D -->|Read-only content object| A
+    A -->|textContent and safe attributes| DOM["DOM"]
+    CSS --> DOM
+    A -->|Guarded getItem / setItem| LS[("localStorage<br/>Language preference only")]
+    A -->|title, description, lang, OG metadata| META["Document metadata"]
+    F["Contact form<br/>Native controls"] -->|Input events and submit| A
+    A -->|Localized errors, aria-invalid and focus| F
+    A -->|Fixed recipient + encoded subject/body| MAIL["Prepared mailto URL"]
+    MAIL -->|Visitor elects to open or send| MC["Visitor's email application"]
+    N["404.html"] -->|Localized recovery links| H
+    X["GitHub / Telegram / LinkedIn"] -.->|Only after visitor activates link| DOM

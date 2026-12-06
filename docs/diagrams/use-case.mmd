@@ -1,0 +1,25 @@
+flowchart LR
+    V((Visitor))
+    subgraph SITE["Kuanysh Yessimkhan — static portfolio"]
+        U1(["Select Kazakh, Russian or English"])
+        U2(["Navigate to a portfolio section"])
+        U3(["Read education, experience, projects and skills"])
+        U4(["Read privacy information"])
+        U5(["Open a public professional contact"])
+        U6(["Enter contact details and consent"])
+        U7(["Validate input locally"])
+        U8(["Open a prepared email draft"])
+        U9(["Recover from an unknown URL"])
+    end
+    V --> U1
+    V --> U2
+    V --> U3
+    V --> U4
+    V --> U5
+    V --> U6
+    V --> U9
+    U2 -.-> U3
+    U1 -.->|translates content, controls, validation and metadata| U3
+    U6 --> U7
+    U7 -->|valid input only| U8
+    U4 -.->|informs consent and data handling| U6

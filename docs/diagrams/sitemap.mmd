@@ -1,0 +1,14 @@
+flowchart TD
+    HOME["Single-page portfolio<br/>index.html"]
+    HOME --> H["#home — introduction & language selector"]
+    HOME --> A["#about — profile & principles"]
+    HOME --> E["#education — KBTU, private school note & learning areas"]
+    HOME --> X["#experience — Astral & WALLHACK/SkyPAD"]
+    HOME --> P["#projects — selected verified work"]
+    HOME --> S["#skills — practical, foundational & direction"]
+    HOME --> I["#interests — hardware, AI & cars"]
+    HOME --> F["#future — backend career plan"]
+    HOME --> C["#contact — public links & local email composer"]
+    HOME --> R["#privacy — localStorage, third parties & data minimization"]
+    HOME --> N["404.html — trilingual recovery"]
+    LANG["Language switcher<br/>KK / RU / EN"] -->|translations, validation & metadata| HOME

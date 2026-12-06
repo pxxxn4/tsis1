@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Kuanysh Yessimkhan — third-year KBTU CSS student and backend developer focused on reliable systems, APIs and data.">
+  <meta name="author" content="Kuanysh Yessimkhan">
+  <meta name="theme-color" content="#0b1118">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'self' mailto:">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Kuanysh Yessimkhan — Backend developer">
+  <meta property="og:description" content="Backend development, real-world systems and engineering learning at KBTU.">
+  <meta property="og:locale" content="en_US">
+  <title>Kuanysh Yessimkhan — Backend developer</title>
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="assets/js/content.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="accessibility.skip">Skip to main content</a>
+  <div class="page-shell">
+    <header class="site-header" id="top">
+      <a class="brand" href="#home" aria-label="Kuanysh Yessimkhan — home" data-i18n-aria="accessibility.home">
+        <span class="brand-mark" aria-hidden="true">KY</span>
+        <span class="brand-copy">KUANYSH<br><span data-i18n="header.role">BACKEND DEVELOPER</span></span>
+      </a>
+
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">
+        <span data-i18n="navigation.menu">Menu</span>
+        <span class="menu-icon" aria-hidden="true"><i></i><i></i></span>
+      </button>
+
+      <nav class="site-nav" id="primary-navigation" aria-label="Main navigation" data-i18n-aria="navigation.label">
+        <a href="#about" data-i18n="navigation.about">About</a>
+        <a href="#education" data-i18n="navigation.education">Education</a>
+        <a href="#experience" data-i18n="navigation.experience">Experience</a>
+        <a href="#projects" data-i18n="navigation.projects">Projects</a>
+        <a href="#contact" data-i18n="navigation.contact">Contact</a>
+      </nav>
+
+      <div class="language-switcher" role="group" aria-label="Choose language" data-i18n-aria="language.label">
+        <button type="button" data-lang="kk" aria-pressed="false" lang="kk">ҚАЗ</button>
+        <button type="button" data-lang="ru" aria-pressed="false" lang="ru">РУС</button>
+        <button type="button" data-lang="en" aria-pressed="true" lang="en">EN</button>
+      </div>
+    </header>
+
+    <noscript><p class="noscript-note">JavaScript is disabled. The complete English version remains available; language switching and the contact form require JavaScript. You can still use the direct contact links.</p></noscript>
+    <p class="sr-only" id="language-status" role="status" aria-live="polite"></p>
+
+    <main id="main-content" tabindex="-1">
+      <section class="hero" id="home" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span><span data-i18n="hero.eyebrow">KBTU · CSS · THIRD YEAR</span></p>
+          <h1 id="hero-title">
+            <span data-i18n="hero.titleLine1">Backend systems.</span>
+            <span class="accent-text" data-i18n="hero.titleLine2">Real-world impact.</span>
+          </h1>
+          <p class="hero-intro" data-i18n="hero.intro">I am Kuanysh Yessimkhan, a third-year KBTU student and backend developer. I turn business processes into reliable APIs, data models and tools that people actually use.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects"><span data-i18n="hero.primaryAction">Explore my work</span><span aria-hidden="true">↘</span></a>
+            <a class="text-link" href="#contact"><span data-i18n="hero.secondaryAction">Let's talk</span><span aria-hidden="true">→</span></a>
+          </div>
+          <div class="hero-meta">
+            <span data-i18n="hero.location">Almaty, Kazakhstan</span>
+            <span data-i18n="hero.focus">TypeScript · PostgreSQL · System design</span>
+          </div>
+        </div>
+
+        <div class="system-card" aria-label="Illustration of a backend request flowing through an API to a database" data-i18n-aria="hero.diagramLabel">
+          <div class="system-card-head"><span data-i18n="hero.diagramTitle">REQUEST LIFECYCLE</span><span class="mono">01 / 03</span></div>
+          <div class="system-map" aria-hidden="true">
+            <div class="system-node node-client"><span class="node-index">01</span><strong data-i18n="hero.nodeClient">CLIENT</strong><small data-i18n="hero.nodeClientSub">interface / bot</small></div>
+            <div class="flow-line flow-one"><i></i></div>
+            <div class="system-node node-api"><span class="node-index">02</span><strong>API</strong><small data-i18n="hero.nodeApiSub">validate / process</small></div>
+            <div class="flow-line flow-two"><i></i></div>
+            <div class="system-node node-data"><span class="node-index">03</span><strong data-i18n="hero.nodeData">DATA</strong><small>PostgreSQL</small></div>
+          </div>
+          <div class="system-card-foot"><span><i class="status-dot" aria-hidden="true"></i><span data-i18n="hero.diagramStatus">DESIGNED FOR RELIABILITY</span></span><span class="mono">200 OK</span></div>
+        </div>
+      </section>
+
+      <section class="quick-facts" aria-label="Key facts" data-i18n-aria="facts.label">
+        <div><strong class="stat-value">03</strong><span data-i18n="facts.year">year at KBTU</span></div>
+        <div><strong class="stat-value">200+</strong><span data-i18n="facts.clients">bot users served</span></div>
+        <div><strong class="stat-value">1,217</strong><span data-i18n="facts.purchases">purchases recorded</span></div>
+        <div><strong class="stat-value">1,446</strong><span data-i18n="facts.transactions">financial transactions</span></div>
+      </section>
+
+      <section class="section about-section" id="about" aria-labelledby="about-title">
+        <div class="section-heading"><span class="section-number">01</span><h2 id="about-title" data-i18n="about.title">Engineering with context</h2></div>
+        <div class="about-grid">
+          <p class="section-lead" data-i18n="about.lead">I care about the space between a business requirement and a dependable system.</p>
+          <div class="prose">
+            <p data-i18n="about.paragraph1">At Astral Computers, I work in a small team on an internal ERP covering inventory, procurement, PC assembly, sales, CRM and finance. My work spans TypeScript, Next.js, PostgreSQL and Prisma: transaction logic, database operations, document workflows and API integrations.</p>
+            <p data-i18n="about.paragraph2">I enjoy understanding how a process works before choosing the technology. That mindset connects my interest in backend architecture with DevOps, distributed systems and high-performance computing — and keeps the focus on real outcomes rather than fashionable tools.</p>
+          </div>
+        </div>
+        <ul class="principle-list">
+          <li><span>01</span><strong data-i18n="about.principle1Title">Understand the process</strong><p data-i18n="about.principle1Text">Map actors, data and failure cases before implementation.</p></li>
+          <li><span>02</span><strong data-i18n="about.principle2Title">Build for reliability</strong><p data-i18n="about.principle2Text">Make transactions, validation and observable behavior explicit.</p></li>
+          <li><span>03</span><strong data-i18n="about.principle3Title">Keep learning</strong><p data-i18n="about.principle3Text">Connect backend engineering with infrastructure and security.</p></li>
+        </ul>
+      </section>
+
+      <section class="section" id="education" aria-labelledby="education-title">
+        <div class="section-heading"><span class="section-number">02</span><h2 id="education-title" data-i18n="education.title">Education & learning</h2></div>
+        <div class="timeline">
+          <article class="timeline-item">
+            <div class="timeline-date"><span>2024—2028</span><span class="tag" data-i18n="education.current">CURRENT</span></div>
+            <div class="timeline-body"><h3 data-i18n="education.university">Kazakh-British Technical University (KBTU)</h3><p class="item-subtitle" data-i18n="education.degree">BSc · Computer Systems and Software (CSS) · Third year · Student ID 24B031025 · Almaty</p><p data-i18n="education.universityText">Building a foundation in software development and systems while applying it in production work.</p></div>
+          </article>
+          <article class="timeline-item school-item">
+            <div class="timeline-date"><span data-i18n="education.schoolLabel">PREVIOUS SCHOOL</span><span class="tag" data-i18n="education.private">PRIVATE</span></div>
+            <div class="timeline-body"><h3 data-i18n="education.schoolTitle">Intentionally not published</h3><p data-i18n="education.schoolText">The school name is omitted at my request to limit unnecessary personal-data exposure.</p></div>
+          </article>
+        </div>
+        <div class="learning-block">
+          <h3 data-i18n="education.learningTitle">Selected learning areas</h3>
+          <p class="muted" data-i18n="education.learningNote">Areas from my current university program and independent practice; this list does not claim that every subject has been completed.</p>
+          <ul class="chip-list" data-i18n-list="education.learningAreas">
+            <li>Algorithms & data structures</li><li>System programming</li><li>System design</li><li>DevOps</li><li>Web development</li><li>High-performance & multiprocessor systems</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section" id="experience" aria-labelledby="experience-title">
+        <div class="section-heading"><span class="section-number">03</span><h2 id="experience-title" data-i18n="experience.title">Experience</h2></div>
+        <article class="experience-card">
+          <div class="experience-top"><div><p class="eyebrow" data-i18n="experience.astralPeriod">AUG 2025 — PRESENT</p><h3 data-i18n="experience.astralRole">Backend developer</h3><p class="item-subtitle">Astral Computers / Astral · <span data-i18n="experience.team">Team of two</span></p></div><span class="experience-index">01</span></div>
+          <ul class="detail-list" data-i18n-list="experience.astralBullets">
+            <li>Contribute to Astral Core, an internal ERP for inventory, procurement, PC assembly, sales, CRM and finance, using TypeScript, Next.js, PostgreSQL and Prisma.</li>
+            <li>Migrated business data from Excel to PostgreSQL and connected Telegram processes to the database through APIs.</li>
+            <li>Developed transaction and database-operation logic for inventory and finance, plus document-generation and recordkeeping modules.</li>
+            <li>Helped build Telegram bots for customers and staff, including Claude Haiku integration for product and availability questions.</li>
+            <li>Supported and tested the ERP for about six months: 447 sales, 1,217 purchases and 1,446 financial transactions were recorded.</li>
+          </ul>
+          <div class="evidence-note"><span data-i18n="experience.evidenceLabel">PRODUCTION OUTCOME</span><p data-i18n="experience.evidenceText">The customer/staff bot has operated since January 2026, serving more than 200 clients and four employees. No customer data or internal source is published here.</p></div>
+        </article>
+        <article class="experience-card compact-card">
+          <div class="experience-top"><div><p class="eyebrow" data-i18n="experience.wallhackPeriod">DEC 2024 — JAN 2025</p><h3 data-i18n="experience.wallhackRole">ARG concept consultant</h3><p class="item-subtitle">WALLHACK / SkyPAD ApS · <span data-i18n="experience.collaboration">Project collaboration</span></p></div><span class="experience-index">02</span></div>
+          <p data-i18n="experience.wallhackText">Proposed stage ideas and game mechanics for alternate-reality games, along with visual concepts and prototypes for team discussion. This extracurricular collaboration strengthened creative problem framing and iterative feedback.</p>
+        </article>
+      </section>
+
+      <section class="section" id="projects" aria-labelledby="projects-title">
+        <div class="section-heading"><span class="section-number">04</span><div><h2 id="projects-title" data-i18n="projects.title">Selected work</h2><p class="section-note" data-i18n="projects.note">Real work and learning evidence. Private production repositories and data remain private.</p></div></div>
+        <div class="project-grid">
+          <article class="project-card">
+            <div class="project-top"><span class="project-number">P—01</span><span class="tag" data-i18n="projects.privateSource">PRIVATE SOURCE</span></div>
+            <h3>Astral Core ERP</h3><p data-i18n="projects.erpText">A unified internal system replacing fragmented operational workflows. I contributed to backend models, transactional inventory/finance logic and document handling within a two-person team.</p>
+            <ul class="tech-list"><li>TypeScript</li><li>Next.js</li><li>PostgreSQL</li><li>Prisma</li></ul>
+            <p class="project-result" data-i18n="projects.erpResult">Used in real sales, procurement, assembly and financial processes.</p>
+          </article>
+          <article class="project-card">
+            <div class="project-top"><span class="project-number">P—02</span><span class="tag" data-i18n="projects.inProduction">IN PRODUCTION</span></div>
+            <h3 data-i18n="projects.botTitle">Customer & staff Telegram bots</h3><p data-i18n="projects.botText">Bots connect users to current business data through APIs. An LLM-assisted product question flow uses Claude Haiku while staff workflows support daily operations.</p>
+            <ul class="tech-list"><li>Node.js</li><li>Telegram Bot API</li><li>REST</li><li>LLM API</li></ul>
+            <p class="project-result" data-i18n="projects.botResult">200+ clients and four staff users since January 2026.</p>
+          </article>
+          <article class="project-card">
+            <div class="project-top"><span class="project-number">P—03</span><span class="tag" data-i18n="projects.migrationTag">DATA MIGRATION</span></div>
+            <h3 data-i18n="projects.migrationTitle">Excel → PostgreSQL → API</h3><p data-i18n="projects.migrationText">Migrated operational data from spreadsheets into PostgreSQL and connected Telegram-based processes to the shared database through APIs instead of reading tables manually.</p>
+            <ul class="tech-list"><li>PostgreSQL</li><li>Prisma</li><li>API integration</li></ul>
+            <p class="project-result" data-i18n="projects.migrationResult">One consistent data path for operational processes.</p>
+          </article>
+          <article class="project-card project-card-accent">
+            <div class="project-top"><span class="project-number">P—04</span><span class="tag" data-i18n="projects.thisSiteTag">ENGINEERING CASE STUDY</span></div>
+            <h3 data-i18n="projects.siteTitle">This trilingual portfolio</h3><p data-i18n="projects.siteText">A dependency-free static site engineered through requirements, UML, implementation, multilingual content, traceable automated tests, review and launch documentation.</p>
+            <ul class="tech-list"><li>Semantic HTML</li><li>CSS</li><li>JavaScript</li><li>Playwright</li></ul>
+            <p class="project-result" data-i18n="projects.siteResult">Designed for accessibility, privacy and straightforward static hosting.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="skills" aria-labelledby="skills-title">
+        <div class="section-heading"><span class="section-number">05</span><h2 id="skills-title" data-i18n="skills.title">Technical toolkit</h2></div>
+        <div class="skills-grid">
+          <article><span class="skill-index">A</span><h3 data-i18n="skills.practicalTitle">Practical experience</h3><p data-i18n="skills.practicalNote">Applied in production or hands-on work.</p><ul class="skill-list" data-i18n-list="skills.practical"><li>TypeScript / Node.js</li><li>Next.js / React</li><li>PostgreSQL / Prisma ORM</li><li>REST API / Postman</li><li>Telegram Bot API</li><li>LLM API integration (Claude)</li><li>Git / OpenMPI</li></ul></article>
+          <article><span class="skill-index">B</span><h3 data-i18n="skills.foundationTitle">Foundational knowledge</h3><p data-i18n="skills.foundationNote">Concepts and tools I continue to strengthen.</p><ul class="skill-list"><li>Python / Java / C++ / C</li><li>Angular</li><li>Docker / Linux</li><li>Nginx / Apache Kafka</li><li>Terraform / Ansible</li><li>SonarQube / NVIDIA CUDA</li></ul></article>
+          <article class="skills-target"><span class="skill-index">C</span><h3 data-i18n="skills.targetTitle">Engineering direction</h3><p data-i18n="skills.targetNote">A backend core, expanded across delivery, ML infrastructure and security.</p><div class="direction-list"><span>BACKEND</span><span>DEVOPS</span><span>MLOPS</span><span>SECOPS</span></div></article>
+        </div>
+      </section>
+
+      <section class="section split-section" id="interests" aria-labelledby="interests-title">
+        <div><div class="section-heading"><span class="section-number">06</span><h2 id="interests-title" data-i18n="interests.title">Beyond the editor</h2></div><p class="section-lead" data-i18n="interests.lead">The same curiosity that draws me to systems also shapes what I explore outside coursework.</p></div>
+        <div class="interest-list">
+          <article><span aria-hidden="true">01 / HW</span><h3 data-i18n="interests.hardwareTitle">Computer hardware</h3><p data-i18n="interests.hardwareText">Components, PC assembly, performance trade-offs and the practical connection between software and hardware.</p></article>
+          <article><span aria-hidden="true">02 / AI</span><h3 data-i18n="interests.aiTitle">Artificial intelligence</h3><p data-i18n="interests.aiText">Useful LLM integrations, clear boundaries around generated output and the infrastructure needed to run AI reliably.</p></article>
+          <article><span aria-hidden="true">03 / AUTO</span><h3 data-i18n="interests.carsTitle">Automobiles</h3><p data-i18n="interests.carsText">Automotive engineering, mechanical systems and the design choices behind performance and usability.</p></article>
+        </div>
+      </section>
+
+      <section class="section future-section" id="future" aria-labelledby="future-title">
+        <div class="section-heading"><span class="section-number">07</span><h2 id="future-title" data-i18n="future.title">Where I am heading</h2></div>
+        <div class="future-grid"><p class="future-statement" data-i18n="future.statement">My goal is to become a backend developer who can own a service from data model to reliable deployment.</p><div class="prose"><p data-i18n="future.paragraph1">I am building depth in backend architecture, APIs, databases and distributed systems. In parallel, I am developing DevOps, MLOps and SecOps skills to understand how software is shipped, observed, scaled and protected.</p><p data-i18n="future.paragraph2">The next step is to turn this breadth into focused engineering judgment: simpler designs, safer changes, measurable reliability and clear communication with the team.</p></div></div>
+      </section>
+
+      <section class="section contact-section" id="contact" aria-labelledby="contact-title">
+        <div class="section-heading"><span class="section-number">08</span><h2 id="contact-title" data-i18n="contact.title">Start a conversation</h2></div>
+        <div class="contact-grid">
+          <div class="contact-copy"><p class="section-lead" data-i18n="contact.lead">Interested in backend engineering, systems, infrastructure or a thoughtful technical conversation?</p><p data-i18n="contact.text">Write through the form or use a direct link. The form only prepares a message in your own email application — it does not send anything to a server.</p>
+            <div class="social-links">
+              <a href="https://github.com/pxxxn4" target="_blank" rel="noopener noreferrer"><span>GitHub</span><span aria-hidden="true">↗</span><small>@pxxxn4</small></a>
+              <a href="https://t.me/pxxxn4" target="_blank" rel="noopener noreferrer"><span>Telegram</span><span aria-hidden="true">↗</span><small>@pxxxn4</small></a>
+              <a href="https://www.linkedin.com/in/kuanysh-yessimkhan-3aab24396" target="_blank" rel="noopener noreferrer"><span>LinkedIn</span><span aria-hidden="true">↗</span><small>Kuanysh Yessimkhan</small></a>
+              <a href="mailto:k_yessimkhan@proton.me" id="direct-email"><span>Proton Mail</span><span aria-hidden="true">↗</span><small>k_yessimkhan@proton.me</small></a>
+            </div>
+          </div>
+          <form class="contact-form" id="contact-form" novalidate>
+            <div class="form-heading"><span data-i18n="contact.formTitle">COMPOSE AN EMAIL</span><span class="mono">LOCAL ONLY</span></div>
+            <div class="field"><label for="contact-name" data-i18n="contact.nameLabel">Your name</label><input id="contact-name" name="name" type="text" required minlength="2" maxlength="80" autocomplete="name" aria-describedby="name-error"><p class="field-error" id="name-error"></p></div>
+            <div class="field"><label for="contact-email" data-i18n="contact.emailLabel">Your email for a reply</label><input id="contact-email" name="email" type="email" required maxlength="120" autocomplete="email" inputmode="email" aria-describedby="email-error"><p class="field-error" id="email-error"></p></div>
+            <div class="field"><label for="contact-message" data-i18n="contact.messageLabel">Message</label><textarea id="contact-message" name="message" required minlength="20" maxlength="2000" rows="5" aria-describedby="message-hint message-error"></textarea><div class="field-meta"><small id="message-hint" data-i18n="contact.messageHint">20–2000 characters. Do not include passwords or sensitive data.</small><small id="message-count" aria-hidden="true">0 / 2000</small></div><p class="field-error" id="message-error"></p></div>
+            <div class="field checkbox-field"><input id="contact-consent" name="consent" type="checkbox" required aria-describedby="consent-error"><label for="contact-consent" data-i18n="contact.consentLabel">I understand that my email application will open and that no message is sent by this website.</label><p class="field-error" id="consent-error"></p></div>
+            <button class="button button-primary form-submit" type="submit"><span data-i18n="contact.submit">Open email application</span><span aria-hidden="true">→</span></button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+            <a class="mail-fallback" id="mail-fallback" href="mailto:k_yessimkhan@proton.me" hidden data-i18n="contact.fallback">If nothing opened, use this prepared email link.</a>
+          </form>
+        </div>
+      </section>
+
+      <section class="section privacy-section" id="privacy" aria-labelledby="privacy-title">
+        <div class="section-heading"><span class="section-number">09</span><h2 id="privacy-title" data-i18n="privacy.title">Privacy, plainly</h2></div>
+        <div class="privacy-grid">
+          <p class="section-lead" data-i18n="privacy.lead">This site is intentionally small: no accounts, no tracking and no hidden data collection.</p>
+          <ul class="privacy-list" data-i18n-list="privacy.items">
+            <li><strong>Local preference.</strong> Only your selected language is stored in your browser's localStorage. It is never sent to me.</li>
+            <li><strong>Contact.</strong> Form input stays in your browser while your email draft is prepared. Your email provider handles anything you choose to send.</li>
+            <li><strong>No trackers.</strong> No analytics, advertising, cookies, external fonts or third-party runtime scripts are used.</li>
+            <li><strong>External links.</strong> GitHub, Telegram, LinkedIn and Proton have their own privacy policies when you choose to open them.</li>
+            <li><strong>Personal-data minimization.</strong> My phone number, street address, grades, documents and previous school name are not published.</li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div><span class="brand-mark" aria-hidden="true">KY</span><p><strong>Kuanysh Yessimkhan</strong><br><span data-i18n="footer.summary">Backend · Systems · Continuous learning</span></p></div>
+      <div class="footer-meta"><p data-i18n="footer.course">KBTU · Software Engineering · TSIS #01</p><p><span data-i18n="footer.updated">Updated</span> · <time datetime="2026-12-06">06.12.2026</time></p></div>
+      <a class="text-link" href="#top"><span data-i18n="footer.backToTop">Back to top</span><span aria-hidden="true">↑</span></a>
+    </footer>
+  </div>
+</body>
+</html>

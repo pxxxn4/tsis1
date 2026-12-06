@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+  <rect width="1200" height="900" fill="#f4f4f1"/>
+  <style>text{font-family:Arial,sans-serif;fill:#353a3e}.line{stroke:#777;stroke-width:2;fill:#fff}.muted{fill:#e2e4e4;stroke:#777;stroke-width:2}.label{font-size:18px}.small{font-size:14px}.heading{font-size:28px;font-weight:bold}</style>
+  <text x="36" y="38" class="heading">DESKTOP — LOW-FIDELITY WIREFRAME</text>
+  <rect x="40" y="66" width="1120" height="70" class="line"/><text x="64" y="108" class="label">KY / NAME</text><text x="408" y="108" class="small">ABOUT  EDUCATION  EXPERIENCE  PROJECTS  CONTACT</text><rect x="984" y="82" width="150" height="40" class="muted"/><text x="1000" y="108" class="small">ҚАЗ / РУС / EN</text>
+  <rect x="40" y="156" width="720" height="250" class="line"/><text x="66" y="194" class="small">KBTU / CSS / THIRD YEAR</text><rect x="66" y="218" width="570" height="30" class="muted"/><rect x="66" y="264" width="510" height="30" class="muted"/><rect x="66" y="320" width="180" height="48" class="line"/><text x="89" y="350" class="small">VIEW WORK</text><text x="285" y="350" class="small">CONTACT →</text>
+  <rect x="784" y="156" width="376" height="250" class="line"/><text x="810" y="192" class="small">SYSTEM DIAGRAM</text><rect x="825" y="217" width="200" height="42" class="muted"/><rect x="910" y="277" width="200" height="42" class="muted"/><rect x="825" y="337" width="200" height="42" class="muted"/>
+  <rect x="40" y="430" width="1120" height="70" class="line"/><text x="64" y="472" class="label">FACT / METRIC × 4</text>
+  <text x="40" y="546" class="heading">SECTION TITLE</text><rect x="40" y="570" width="450" height="110" class="line"/><rect x="520" y="570" width="640" height="110" class="line"/><text x="62" y="626" class="label">LEAD</text><text x="542" y="626" class="label">TRUTHFUL CONTENT</text>
+  <text x="40" y="732" class="heading">PROJECTS / EXPERIENCE</text><rect x="40" y="754" width="550" height="110" class="line"/><rect x="610" y="754" width="550" height="110" class="line"/><text x="62" y="815" class="label">CARD 01</text><text x="632" y="815" class="label">CARD 02</text>
+</svg>
