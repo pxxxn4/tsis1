@@ -1,0 +1,3 @@
+# Apache-compatible custom error document for the root of the free domain.
+# Upload this file to htdocs together with 404.html, then re-run public PUB-07.
+ErrorDocument 404 /404.html

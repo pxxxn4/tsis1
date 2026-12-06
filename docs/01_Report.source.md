@@ -7,7 +7,7 @@
 **Report date:** 6 December 2026  
 **Project type:** Original static personal portfolio, English / Russian / Kazakh
 
-> **CURRENT STATUS: VERIFIED LOCAL RELEASE CANDIDATE; NOT YET LAUNCHED.** Public InfinityFree HTTPS deployment, public GitHub URL/tag, teacher supervision and independent second-person testing remain PENDING. The detailed execution summary is inserted below from machine-readable test output. No claim of teacher approval, manual-user feedback or public availability is made in this revision.
+> **CURRENT STATUS: PUBLIC HTTPS VERSION ONLINE.** `https://pxn4.site.je/` is publicly rendered and independently manually tested on Windows/Chrome. Public GitHub URL/tag, teacher supervision, strict-school privacy acceptance and custom-404 host configuration remain PENDING. Results below distinguish local verification, live smoke checks and real reviewer observations; they are not merged into a claim of universal compatibility.
 
 ## Executive summary
 
@@ -49,8 +49,8 @@ Project goals:
 | Data entered into a static form appears to be sent | Medium / High | Explicit consent and disclosure; `mailto:` only; ready—not sent—status; persistent fallback link | Mail-client dependency remains |
 | Keyboard/mobile inaccessibility | Medium / High | Native controls, skip link, visible focus, reduced motion, 44px controls, axe and multi-width tests | Locally tested |
 | localStorage/history restrictions | Low / Medium | Guard both operations; current session and direct links continue without persistence | Locally tested |
-| Hosting/HTTPS differs from local behavior | Medium / High | Required public regression and screenshots | PENDING public test |
-| Teacher or independent test unavailable | Medium / High | Provide structured record sheets and real-user tasks; never synthesize results | PENDING external evidence |
+| Hosting/HTTPS differs from local behavior | Medium / High | Required public regression and screenshots | Public core checks observed; custom 404 configuration remains open |
+| Teacher or independent test unavailable | Medium / High | Provide structured record sheets and real-user tasks; never synthesize results | Independent detailed Windows/Chrome test completed; teacher checkpoints pending |
 
 ## 1.3 Functional requirements
 
@@ -141,14 +141,14 @@ As a visitor, I want clear validation and no false delivery claim.
 | B-02 | P0 | Approved education, experience, projects, skills, interests and plans | FR-02–06 | Implemented; source reviewed |
 | B-03 | P0 | Public contacts and prohibited-data/tracking review | FR-07, NFR-04 | Implemented; verified locally |
 | B-04 | P0 | Responsive navigation, progressive enhancement and baseline accessibility | FR-08, NFR-01–03 | Implemented; verified locally |
-| B-05 | P0 | InfinityFree static deployment and HTTPS smoke test | NFR-05/08 | PENDING external account/URL |
+| B-05 | P0 | InfinityFree static deployment and HTTPS smoke test | NFR-05/08 | Public URL and certificate observed; custom 404 fix pending upload/retest |
 
 | Order | Priority | Iteration 2 — contact and quality | Requirements | Status |
 |---|---|---|---|---|
 | B-06 | P1 | Trilingual validated mail composer and no-JS direct-email fallback | FR-10, NFR-04/05 | Implemented; verified locally |
 | B-07 | P0 | Accessibility/responsive review and defect corrections | NFR-01–03 | Implemented; automated checks inserted below |
 | B-08 | P1 | Static performance/privacy/security hardening and documentation | NFR-04–07 | Implemented; public performance pending |
-| B-09 | P0 | Browser/deployment regression and traceability | All | Local regression executed; deployment PENDING |
+| B-09 | P0 | Browser/deployment regression and traceability | All | Local full suite and public smoke executed; custom 404 is the only current public-smoke failure |
 
 Teacher checkpoints are kept separately in `SUPERVISION.md`; all CP-01 through CP-05 feedback/date/approval fields are **PENDING**. Internal iteration is not represented as teacher supervision. Any teacher-requested modifications must be appended after the actual checkpoint.
 
@@ -279,21 +279,21 @@ Additional mapping:
 | Requirement/non-story criterion | Tests/evidence | External remainder |
 |---|---|---|
 | NFR-01 responsive/target size | B-08, B-09, screenshots | Repeat on physical mobile/public host |
-| NFR-02 usable navigation/persistence | B-04, B-05, B-07, B-23 | Independent usability observation PENDING |
+| NFR-02 usable navigation/persistence | B-04, B-05, B-07, B-23; Tester A public Windows/Chrome run | Manual tasks and persistence observed positively |
 | NFR-03 accessibility | B-06, B-09–B-12, B-19 + axe JSON | Screen-reader/manual WCAG judgment PENDING |
 | NFR-04 privacy/no trackers | C-09, C-14; B-13, B-16 | Owner approval before launch |
-| NFR-05 input/link/resource security | C-10, C-13; B-13, B-15, B-20 | Real HTTPS certificate/headers PENDING |
+| NFR-05 input/link/resource security | C-10, C-13; B-13, B-15, B-20; PUB-01–08 | Valid ZeroSSL chain observed 6 Dec; header limits/anti-bot documented |
 | NFR-06 local performance/budget | B-21, B-24 + JSON | Public mobile Lighthouse PENDING |
 | NFR-07 maintainability | C-01–C-05, C-19–C-20; README/AGENTS; four local thematic commits | Public GitHub URL/push PENDING |
-| NFR-08 reliability/browser engines | Common B tests on Chromium/Firefox/WebKit; B-17/18/20/22 | Current deployed Safari/Edge matrix PENDING |
+| NFR-08 reliability/browser engines | Common local B tests plus public PUB checks on Chromium/Firefox/WebKit | Custom 404 host mapping pending; real Safari/Edge matrix and nonspecific Safari criticism unresolved |
 
 ## 6.3 Automated and manual test boundary
 
 The executable suite covers navigation, language switching, metadata, exact content structure, links, four responsive widths, touch controls, keyboard focus, no-JS behavior and disabled-form privacy, missing-locale fallback, error handling, storage failure, form boundaries/special characters, privacy/no external calls, safe destination attributes, browser console/resources, a trilingual 404 including nested missing-path recovery, performance budgets and visual evidence. Common behavioral tests execute on all three Playwright engines; axe, performance and duplicate screenshots execute once in Chromium.
 
-WebKit downloaded for the current macOS target reports a frozen OS-specific build warning; it is useful independent-engine regression but must not be described as testing the latest two versions of desktop Safari. Actual public Chrome/Firefox/Safari/Edge compatibility and HTTPS remain necessary.
+WebKit downloaded for the current macOS target reports a frozen OS-specific build warning; it is useful independent-engine regression but must not be described as testing the latest two versions of desktop Safari. A separate MacBook Air/Safari reviewer supplied a strongly negative subjective evaluation without a reproducible malfunction, so real branded Safari compatibility is not marked as independently confirmed. Concrete symptoms have been requested rather than inventing a defect or hiding the criticism.
 
-**Independent second-person test: PENDING.** `MANUAL_TEST.md` supplies tasks and defect records. It must be completed by a real person and their observations verified by the developer. Automated results are not substituted for that requirement.
+**Independent second-person test: COMPLETED for Tester A on public Windows/Chrome.** The reviewer recognized identity and goals, exercised Kazakh/Russian/English switching and refresh persistence, navigation and all three professional links, empty/invalid/valid form states, a real Outlook draft and keyboard operation. Outlook was not used to send anything. LinkedIn's own login wall is documented as an external limitation. Tester A did not personally claim phone coverage. Additional brief iPhone/Samsung positive feedback is recorded only as limited supplementary evidence, while the MacBook Air/Safari negative comment remains unresolved qualitatively. `MANUAL_TEST.md` preserves the scoped results and non-defect analysis.
 
 ## 6.4 Defect-and-correction log
 
@@ -301,7 +301,7 @@ WebKit downloaded for the current macOS target reports a frozen OS-specific buil
 
 ## 6.5 Security, dependability and backup
 
-The source contains no secret values or authentication. Validation is client-side only because the site sends nothing to an application backend; this is not misrepresented as server-side security. The email recipient is fixed, subject/body are length-limited and percent encoded, direct input is never inserted with `innerHTML`, and no dynamic third-party scripts run. Form-ready state is removed after an edit so an old draft cannot be mistaken for new content. Final review identified and the implementation corrected a no-JavaScript native-GET disclosure path: form controls now begin hidden and disabled, and are enabled only after successful initialization. B-17 forces native submission with test values and verifies that disabled fields serialize no personal data; B-30 independently aborts locale content and verifies the safe fallback. Root-relative 404 assets/recovery links are tested through a nested missing route with an actual 404 response; InfinityFree behavior remains a separate required host test.
+The source contains no secret values or authentication. Validation is client-side only because the site sends nothing to an application backend; this is not misrepresented as server-side security. The email recipient is fixed, subject/body are length-limited and percent encoded, direct input is never inserted with `innerHTML`, and no dynamic third-party scripts run. Form-ready state is removed after an edit so an old draft cannot be mistaken for new content. Final review identified and the implementation corrected a no-JavaScript native-GET disclosure path: form controls now begin hidden and disabled, and are enabled only after successful initialization. B-17 forces native submission with test values and verifies that disabled fields serialize no personal data; B-30 independently aborts locale content and verifies the safe fallback. Root-relative 404 assets/recovery links are tested locally through a nested missing route with an actual 404 response. On the live host, however, InfinityFree currently returns its own default `404 Not Found` document and PUB-07 fails on all three engines. An Apache `.htaccess` mapping to `/404.html` has been added for upload; public custom recovery remains pending until that file is present and the public smoke result is green.
 
 A local Git object store now backs the thematic history; an additional private off-machine backup/repository is still recommended before launch. Submission source should contain no `.env`, browser downloads, `node_modules` or account files. Before launch the owner should preserve the release ZIP and source separately, initialize the meaningful Git history, and record the final commit/tag only after actual creation.
 
@@ -319,36 +319,48 @@ Accepted, corrected and rejected recommendations are documented below with evide
 
 ## 8.1 Release and hosting status
 
-The release file set is `index.html`, `404.html` and `assets/`; it requires no build command. `DEPLOYMENT.md` gives the InfinityFree Upload/File Manager sequence and public regression. Uploading repository tests, AI records, local browser binaries or CV files is intentionally excluded.
+The release file set is `index.html`, `404.html`, `.htaccess` and `assets/`; it requires no build command. `DEPLOYMENT.md` gives the InfinityFree Upload/File Manager sequence and public regression. Uploading repository tests, AI records, local browser binaries or CV files is intentionally excluded.
 
 | Launch evidence | Status |
 |---|---|
-| InfinityFree account and free subdomain | PENDING owner account |
-| Release uploaded to `htdocs` | PENDING |
-| HTTPS certificate verified in browser | PENDING |
-| All languages, anchors, assets, forms and mobile layout on public URL | PENDING |
-| Public launch screenshots | PENDING |
-| Public URL, launch date/time and hosting limitations in `04_Demo.txt` | PENDING |
+| InfinityFree account and free subdomain | Complete — `https://pxn4.site.je/` |
+| Release available from public host `htdocs` | Confirmed by actual public rendering |
+| HTTPS certificate verified | Valid ZeroSSL chain observed through HTTPS/TLS on 6 December 2026 |
+| Languages, anchors, assets, forms and mobile layout on public URL | PUB-01–PUB-06 and PUB-08 pass in Chromium/Firefox/WebKit; actual Outlook draft also passed independently |
+| Real nested-path custom 404 | **PUB-07 FAILS — server default 404; `.htaccess` upload/retest pending** |
+| Public launch screenshots | Captured under `docs/evidence/public-*.png` |
+| Independent detailed manual user test | Tester A on Windows/Chrome completed; real Outlook draft, no email sent |
+| Public URL, launch date/time and hosting limitations in `04_Demo.txt` | `https://pxn4.site.je/`; public smoke executed 2026-12-06T18:10:04Z; anti-bot/LinkedIn/mail-client/custom-404 limitations recorded |
 | Meaningful local final commit and archive | Exact local final-package SHA is recorded in `04_Demo.txt`; public repository/tag decision PENDING |
-| Definition of Done | NOT YET CLAIMED |
+| Definition of Done | NOT YET CLAIMED — public core site and required independent manual test are verified, but strict-school acceptance, teacher checkpoints, public repository/tag and custom 404 remain open |
 
-Hosting limitations expected for a static release are limited server-header control, dependency on the provider's availability/SSL workflow and mailto behavior. Actual observed limitations must be recorded after launch rather than guessed. No custom domain or paid plan is needed.
+Observed hosting limitations are a first-visit JavaScript/cookie anti-bot challenge, possible dropping of non-anti-bot query parameters during that redirect, limited response-header control, InfinityFree's current default nested-path 404 document until `.htaccess` is applied, provider availability and mailto dependence on a configured client. LinkedIn may show its own login wall. No custom domain or paid plan is needed.
 
-## 8.2 Reflection — pre-release revision (468 words)
+## 8.2 Public verification evidence
 
-The first useful prompt did not simply ask for a visual landing page. It supplied a personal identity, Student ID, KBTU program, contacts, interests and a backend career direction, together with a CV and a demanding engineering brief. The first important change was therefore one of framing: this became a traceable software project rather than a generated decorative website. I separated verified facts from proposed wording, and I treated privacy and deployment as engineering requirements rather than small print.
+{{PUBLIC_SUMMARY}}
 
-The requirements draft gave the project measurable behavior: complete three-language content, stable identifiers, responsive layouts, keyboard access, local validation, safe links and evidence mapping. The architecture draft suggested central content, guarded language storage, safe DOM updates and mailto as an honest static alternative to a server form. I accepted those ideas selectively. One generated architecture response used an unrelated name and invented example projects; I rejected all of that content rather than allowing fluent AI output to become biography. I also corrected the JavaScript-only tendency by retaining a semantic English document that remains readable without scripts.
+![Actual public English HTTPS homepage](docs/evidence/public-desktop-en.png)
+
+![Actual public mobile Kazakh homepage](docs/evidence/public-mobile-kk.png)
+
+## 8.3 Reflection — public-launch revision
+
+The first useful prompt supplied more than a visual task: identity, Student ID, KBTU program, contacts, interests and backend plans, with a CV and an engineering brief. I therefore framed the work as a traceable project, separating verified facts from generated wording and treating privacy and deployment as requirements.
+
+Requirements gave the project measurable behavior: three complete languages, responsive layouts, keyboard access, safe links and evidence mapping. Planning suggested central content, guarded language storage, safe DOM methods and mailto. I accepted those ideas selectively, rejected a generated identity and invented projects, and kept a semantic English baseline instead of making reading dependent on JavaScript.
 
 Implementation changed the abstract plan into a single-page system with complete English, Russian and Kazakh data, dynamic metadata, responsive navigation, a local email composer and a trilingual error page. The visual system uses original CSS and a request-lifecycle illustration, avoiding photographs, licensing issues and external assets. Separating content, styling and behavior made translation parity and security review practical.
 
-Testing then replaced the phrase “it works” with executable evidence. Content tests compared every translation key and checked factual anchors, private-data exclusions and JavaScript syntax. Browser scenarios exercised language persistence, section hashes, keyboard focus, mobile menus, multiple widths, malformed input, special characters in mail drafts, localStorage failure, unavailable JavaScript, requests and custom recovery. Automated checks also measured asset size and local browser behavior, while axe supplied a bounded accessibility audit. Findings and corrections are recorded in the defect log rather than erased.
+Testing replaced “it works” with executable evidence. Translation-key, source and browser checks covered metadata, language persistence, keyboard focus, mobile menus, responsive widths, malformed and valid input, encoded drafts, storage failure and third-party requests. Findings were fixed and recorded: focus loss, contrast, overflow, test oracles and the no-JavaScript native-GET privacy risk.
 
-At the time of this pre-release reflection, I have not verified public launch. Consequently, I cannot honestly claim that InfinityFree SSL, hosted forms, public assets or production mobile behavior work yet. Those steps, an independent person’s feedback, teacher supervision and a public repository remain open. The contact form also retains an unavoidable limitation: composing a draft is not delivery and depends on a configured email application.
+Public launch exposed InfinityFree's anti-bot gate: JavaScript and a technical cookie are required before visitors reach the otherwise static site. Public Chromium, Firefox and WebKit checks then confirmed identity, languages, navigation, contact preparation and mobile layout. Another host issue remains: nested missing paths return the provider's default 404. I added an Apache mapping, but it must be uploaded and retested before counting it as working.
 
-After real deployment, the next improvement is to repeat the full regression on the HTTPS subdomain, measure hosted mobile performance, add public screenshots and complete the feedback/fix loop. A later technical iteration could add a genuinely secure server-side contact channel with spam protection and a threat model, but only if that complexity is justified. For this release, the main lesson is that useful vibe coding comes from controlling context: precise facts, explicit exclusions, reviewable output, executable tests and the willingness to label unresolved evidence as pending.
+Independent Windows/Chrome feedback verified what automation could not: Tester A understood the site, switched languages, used links and validation, navigated with visible keyboard focus and opened a real Outlook draft with the expected subject. Nothing was sent. LinkedIn's own login wall was recorded as an external limitation. Brief iPhone/Samsung approvals are only supplementary signals. A strongly negative MacBook Air/Safari reaction was not hidden, but without a reproducible symptom it is not evidence of a specific malfunction; clarification is still needed.
 
-*Pre-release word count is verified by the document build script. A final launch paragraph must replace the pending launch statement after deployment; this revision does not pretend that launch has occurred.*
+Immediate next steps are to clarify the Safari criticism, resolve the school's privacy exception, complete teacher supervision, upload and retest the 404 mapping, and measure hosted mobile performance. A public repository must remain separate from local commits. Email composition still depends on a configured client and is not delivery. The main lesson is that useful vibe coding requires precise facts, explicit boundaries, reviewable output, executable tests, real users and honest pending evidence.
+
+*Word-count verification note: this public-launch revision describes only evidence observed by its revision date; it does not pretend that custom 404, teacher supervision, branded Safari coverage or the privacy exception is complete.*
 
 ## References and supporting artifacts
 

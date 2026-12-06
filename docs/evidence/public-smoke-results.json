@@ -1,0 +1,208 @@
+{
+  "target": "https://pxn4.site.je",
+  "executedAt": "2026-12-06T18:10:04.032Z",
+  "scope": "Read-only public smoke regression. No forms are submitted to a server and no email draft is sent. Browser anti-bot is allowed to execute normally. Physical-device behavior and branded latest Safari/Edge require separate observation.",
+  "browsers": {
+    "chromium": {
+      "version": "141.0.7390.37",
+      "consoleErrorsIncludingExpected404": [
+        "Failed to load resource: the server responded with a status of 404 ()"
+      ],
+      "requestFailuresIncludingDeliberate404": [],
+      "expectedNavigationAborts": [],
+      "server5xx": []
+    },
+    "firefox": {
+      "version": "142.0.1",
+      "consoleErrorsIncludingExpected404": [],
+      "requestFailuresIncludingDeliberate404": [],
+      "expectedNavigationAborts": [],
+      "server5xx": []
+    },
+    "webkit": {
+      "version": "26.0",
+      "consoleErrorsIncludingExpected404": [],
+      "requestFailuresIncludingDeliberate404": [
+        "Frame load interrupted: https://pxn4.site.je/missing/nested/path"
+      ],
+      "expectedNavigationAborts": [
+        "Frame load interrupted: https://pxn4.site.je/missing/nested/path"
+      ],
+      "server5xx": []
+    }
+  },
+  "results": [
+    {
+      "project": "chromium",
+      "id": "PUB-01",
+      "description": "public HTTPS homepage passes host anti-bot and renders identity",
+      "result": "PASS",
+      "actual": "https://pxn4.site.je/?i=2&lang=ru"
+    },
+    {
+      "project": "chromium",
+      "id": "PUB-02",
+      "description": "KK/RU/EN switch updates real public DOM and metadata",
+      "result": "PASS",
+      "actual": "https://pxn4.site.je/?i=2&lang=kk"
+    },
+    {
+      "project": "chromium",
+      "id": "PUB-03",
+      "description": "selected language survives public refresh",
+      "result": "PASS",
+      "actual": "verified"
+    },
+    {
+      "project": "chromium",
+      "id": "PUB-04",
+      "description": "main navigation and professional destinations work",
+      "result": "PASS",
+      "actual": "verified"
+    },
+    {
+      "project": "chromium",
+      "id": "PUB-05",
+      "description": "localized validation and encoded draft work on public host without sending",
+      "result": "PASS",
+      "actual": "verified"
+    },
+    {
+      "project": "chromium",
+      "id": "PUB-06",
+      "description": "mobile menu, language controls and no horizontal overflow",
+      "result": "PASS",
+      "actual": "verified"
+    },
+    {
+      "project": "chromium",
+      "id": "PUB-07",
+      "description": "real nested public missing route renders root-safe custom recovery",
+      "result": "FAIL",
+      "actual": "The input did not match the regular expression /Wrong endpoint/. Input:\n\n'404 Not Found'\n"
+    },
+    {
+      "project": "chromium",
+      "id": "PUB-08",
+      "description": "no unexpected runtime errors after classifying deliberate 404 and navigation cancellations",
+      "result": "PASS",
+      "actual": "no unexpected errors after classification; deliberate 404 and anti-bot navigations retained separately"
+    },
+    {
+      "project": "firefox",
+      "id": "PUB-01",
+      "description": "public HTTPS homepage passes host anti-bot and renders identity",
+      "result": "PASS",
+      "actual": "https://pxn4.site.je/?i=2&lang=ru"
+    },
+    {
+      "project": "firefox",
+      "id": "PUB-02",
+      "description": "KK/RU/EN switch updates real public DOM and metadata",
+      "result": "PASS",
+      "actual": "https://pxn4.site.je/?i=2&lang=kk"
+    },
+    {
+      "project": "firefox",
+      "id": "PUB-03",
+      "description": "selected language survives public refresh",
+      "result": "PASS",
+      "actual": "verified"
+    },
+    {
+      "project": "firefox",
+      "id": "PUB-04",
+      "description": "main navigation and professional destinations work",
+      "result": "PASS",
+      "actual": "verified"
+    },
+    {
+      "project": "firefox",
+      "id": "PUB-05",
+      "description": "localized validation and encoded draft work on public host without sending",
+      "result": "PASS",
+      "actual": "verified"
+    },
+    {
+      "project": "firefox",
+      "id": "PUB-06",
+      "description": "mobile menu, language controls and no horizontal overflow",
+      "result": "PASS",
+      "actual": "verified"
+    },
+    {
+      "project": "firefox",
+      "id": "PUB-07",
+      "description": "real nested public missing route renders root-safe custom recovery",
+      "result": "FAIL",
+      "actual": "The input did not match the regular expression /Wrong endpoint/. Input:\n\n'404 Not Found'\n"
+    },
+    {
+      "project": "firefox",
+      "id": "PUB-08",
+      "description": "no unexpected runtime errors after classifying deliberate 404 and navigation cancellations",
+      "result": "PASS",
+      "actual": "no unexpected errors after classification; deliberate 404 and anti-bot navigations retained separately"
+    },
+    {
+      "project": "webkit",
+      "id": "PUB-01",
+      "description": "public HTTPS homepage passes host anti-bot and renders identity",
+      "result": "PASS",
+      "actual": "https://pxn4.site.je/?i=2&lang=ru"
+    },
+    {
+      "project": "webkit",
+      "id": "PUB-02",
+      "description": "KK/RU/EN switch updates real public DOM and metadata",
+      "result": "PASS",
+      "actual": "https://pxn4.site.je/?i=2&lang=kk"
+    },
+    {
+      "project": "webkit",
+      "id": "PUB-03",
+      "description": "selected language survives public refresh",
+      "result": "PASS",
+      "actual": "verified"
+    },
+    {
+      "project": "webkit",
+      "id": "PUB-04",
+      "description": "main navigation and professional destinations work",
+      "result": "PASS",
+      "actual": "verified"
+    },
+    {
+      "project": "webkit",
+      "id": "PUB-05",
+      "description": "localized validation and encoded draft work on public host without sending",
+      "result": "PASS",
+      "actual": "verified"
+    },
+    {
+      "project": "webkit",
+      "id": "PUB-06",
+      "description": "mobile menu, language controls and no horizontal overflow",
+      "result": "PASS",
+      "actual": "verified"
+    },
+    {
+      "project": "webkit",
+      "id": "PUB-07",
+      "description": "real nested public missing route renders root-safe custom recovery",
+      "result": "FAIL",
+      "actual": "The input did not match the regular expression /Wrong endpoint/. Input:\n\n'404 Not Found'\n"
+    },
+    {
+      "project": "webkit",
+      "id": "PUB-08",
+      "description": "no unexpected runtime errors after classifying deliberate 404 and navigation cancellations",
+      "result": "PASS",
+      "actual": "no unexpected errors after classification; deliberate 404 and anti-bot navigations retained separately"
+    }
+  ],
+  "summary": {
+    "passed": 21,
+    "failed": 3
+  }
+}

@@ -13,7 +13,7 @@ This is Kuanysh Yessimkhan's original personal portfolio for KBTU Software Engin
 - Rebuild report PDFs only after a full 30-scenario browser run: `npm run docs` (create `.venv` and install `reportlab pillow`; see `scripts/build_documents.py`).
 - Rebuild safe source/public ZIPs and checksums: `npm run package` after PDFs/tests are current.
 
-Do not install runtime dependencies: the published website needs only `index.html`, `404.html`, and `assets/`.
+Do not install runtime dependencies: the published website needs only `index.html`, `404.html`, `.htaccess`, and `assets/`.
 
 ## Structure and conventions
 

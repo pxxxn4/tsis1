@@ -26,6 +26,7 @@ Upload **the contents, not the parent project folder**, of this release:
 
 - `index.html`
 - `404.html`
+- `.htaccess` (configures the custom 404 response; enable hidden-file display if needed)
 - `assets/css/styles.css`
 - `assets/js/content.js`
 - `assets/js/app.js`

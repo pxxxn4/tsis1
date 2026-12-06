@@ -32,7 +32,7 @@ def digest(path):
 
 
 def main():
-    public_files = ["index.html", "404.html", "assets"]
+    public_files = ["index.html", "404.html", ".htaccess", "assets"]
     source_files = [
         *public_files,
         "README.md", "AGENTS.md", "LICENSE", "THIRD_PARTY_NOTICES.md",

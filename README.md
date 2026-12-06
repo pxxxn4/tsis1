@@ -49,7 +49,7 @@ npm run package
 
 ## Publish on InfinityFree
 
-Upload **the contents** of `index.html`, `404.html` and `assets/` into `htdocs`. Do not upload `node_modules`, tests, the CV, this repository's evidence PDFs or any credentials. Configure and verify the free subdomain's HTTPS/SSL, then test every language and contact path from the public URL.
+Upload **the contents** of `index.html`, `404.html`, `.htaccess` and `assets/` into `htdocs`. The `.htaccess` maps InfinityFree/Apache's default 404 response to the local `404.html`; verify the real public behavior after uploading it. Do not upload `node_modules`, tests, the CV, this repository's evidence PDFs or any credentials. Configure and verify the free subdomain's HTTPS/SSL, then test every language and contact path from the public URL.
 
 See `DEPLOYMENT.md` for detailed steps.
 

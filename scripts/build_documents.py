@@ -319,6 +319,34 @@ def traceability():
     return "\n".join(lines)
 
 
+def public_summary():
+    path = DOCS / "evidence/public-smoke-results.json"
+    if not path.exists():
+        return "Public smoke evidence: PENDING."
+    data = json.loads(path.read_text())
+    rows = {}
+    for item in data.get("results", []):
+        rows.setdefault(item["id"], {"description": item["description"], "projects": {}})[("projects")][item["project"]] = item["result"]
+    summary = data.get("summary", {})
+    lines = [
+        f"**Public target:** `{data.get('target')}`  ",
+        f"**Executed at:** {data.get('executedAt')}. PASS: **{summary.get('passed', 0)}**; FAIL: **{summary.get('failed', 0)}**.",
+        "",
+        "| Public check | Chromium | Firefox | WebKit |",
+        "|---|---|---|---|",
+    ]
+    for identifier, row in sorted(rows.items()):
+        description = row["description"].replace("|", "\\|")
+        lines.append(f"| {identifier} {description} | {row['projects'].get('chromium', 'PENDING')} | {row['projects'].get('firefox', 'PENDING')} | {row['projects'].get('webkit', 'PENDING')} |")
+    pub07 = rows.get("PUB-07", {}).get("projects", {})
+    lines.append("")
+    if any(state == "FAIL" for state in pub07.values()):
+        lines.append("**Outstanding public defect:** the custom 404 scenario fails: InfinityFree returns its default `404 Not Found` document instead of the local `404.html`. `.htaccess` with `ErrorDocument 404 /404.html` is now included in the source/public archives, but it must actually be uploaded and this test must be repeated. The failed rows are preserved rather than rewritten as passes. All other public scenarios are within the explicit anti-bot/navigation classification.")
+    else:
+        lines.append("**Custom 404:** the current public smoke file records no failed PUB-07 scenario. Hosting anti-bot and third-party limitations still apply; this result is not a physical-device or latest branded-browser guarantee.")
+    return "\n".join(lines)
+
+
 def read_marker(name: str, default="PENDING — artifact not yet available."):
     path = DOCS / name
     return path.read_text().strip() if path.exists() else default
@@ -327,6 +355,7 @@ def read_marker(name: str, default="PENDING — artifact not yet available."):
 def substitute_report(source: str):
     replacements = {
         "{{TEST_SUMMARY}}": result_summary(),
+        "{{PUBLIC_SUMMARY}}": public_summary(),
         "{{TRACEABILITY_STATUS}}": traceability(),
         "{{DEFECT_LOG}}": read_marker("defect-log.md"),
         "{{AI_REVIEW_EVALUATION}}": read_marker("ai-review-evaluation.md"),
@@ -444,7 +473,7 @@ def main():
     generate_figures()
     build_pdf(DOCS / "01_Report.source.md", ROOT / "01_Report.pdf", "01 — Engineering Report", substitute_report)
     build_pdf(DOCS / "03_AI_Evidence.source.md", ROOT / "03_AI_Evidence.pdf", "03 — AI Workflow Evidence", substitute_ai)
-    reflection = (DOCS / "01_Report.source.md").read_text().split("## 8.2 Reflection")[1].split("*Pre-release word count")[0]
+    reflection = (DOCS / "01_Report.source.md").read_text().split("## 8.3 Reflection")[1].split("*Word-count verification note")[0]
     body = "\n".join(reflection.splitlines()[2:])
     words = re.findall(r"\b[\w’'-]+\b", body)
     print(f"Reflection: {len(words)} words (required 400–600)")
