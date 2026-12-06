@@ -7,7 +7,7 @@
 **Report date:** 6 December 2026  
 **Project type:** Original static personal portfolio, English / Russian / Kazakh
 
-> **CURRENT STATUS: PUBLIC HTTPS VERSION ONLINE.** `https://pxn4.site.je/` is publicly rendered and independently manually tested on Windows/Chrome. Public GitHub URL/tag, teacher supervision, strict-school privacy acceptance and custom-404 host configuration remain PENDING. Results below distinguish local verification, live smoke checks and real reviewer observations; they are not merged into a claim of universal compatibility.
+> **CURRENT STATUS: PUBLIC HTTPS VERSION ONLINE.** `https://pxn4.site.je/` is publicly rendered and independently manually tested on Windows/Chrome. Public GitHub is available at `https://github.com/pxxxn4/tsis1`; teacher supervision, strict-school privacy acceptance and custom-404 host configuration remain PENDING. Results below distinguish local verification, live smoke checks and real reviewer observations; they are not merged into a claim of universal compatibility.
 
 ## Executive summary
 
@@ -244,7 +244,7 @@ The first usable output was generated from the supplied brief, planning and desi
 
 Implementation follows semantic articles, lists, headings, landmarks and native inputs. No unnecessary package enters the public release. Development dependencies exist only to automate Chromium/Firefox/WebKit, accessibility and content checks. No secret, placeholder identity, fabricated project, exposed document or unused external component is included.
 
-`README.md` documents local serving and deployment; `AGENTS.md` fixes project map, conventions and acceptance criteria. `DEPLOYMENT.md` defines the external launch sequence. The owner explicitly authorized local Git initialization and four thematic commits: requirements/design, implementation, tests/review and final package. Public GitHub publication, push and repository URL remain external steps unless separately authorized. The final commit identifier is written to `04_Demo.txt` only after it exists; publishing and push are never implied by local history.
+`README.md` documents local serving and deployment; `AGENTS.md` fixes project map, conventions and acceptance criteria. `DEPLOYMENT.md` defines the external launch sequence. The owner explicitly authorized local Git initialization and four thematic commits: requirements/design, implementation, tests/review and final package. The public source repository is `https://github.com/pxxxn4/tsis1`. First four commits appeared remotely before public-launch verification; the fifth covered launch/manual evidence and the sixth synchronizes final reference metadata. `04_Demo.txt` records the exact final commit only after it exists. Public `main` is synchronized only with explicit owner authorization and the remote SHA is checked afterward.
 
 # T5. Multilingual and accessible experience
 
@@ -284,7 +284,7 @@ Additional mapping:
 | NFR-04 privacy/no trackers | C-09, C-14; B-13, B-16 | Owner approval before launch |
 | NFR-05 input/link/resource security | C-10, C-13; B-13, B-15, B-20; PUB-01–08 | Valid ZeroSSL chain observed 6 Dec; header limits/anti-bot documented |
 | NFR-06 local performance/budget | B-21, B-24 + JSON | Public mobile Lighthouse PENDING |
-| NFR-07 maintainability | C-01–C-05, C-19–C-20; README/AGENTS; four local thematic commits | Public GitHub URL/push PENDING |
+| NFR-07 maintainability | C-01–C-05, C-19–C-20; README/AGENTS; six local thematic commits and public `pxxxn4/tsis1` | Latest SHA synchronization is checked against `origin/main`; no additional tag needed because release archives are provided |
 | NFR-08 reliability/browser engines | Common local B tests plus public PUB checks on Chromium/Firefox/WebKit | Custom 404 host mapping pending; real Safari/Edge matrix and nonspecific Safari criticism unresolved |
 
 ## 6.3 Automated and manual test boundary
@@ -331,8 +331,8 @@ The release file set is `index.html`, `404.html`, `.htaccess` and `assets/`; it 
 | Public launch screenshots | Captured under `docs/evidence/public-*.png` |
 | Independent detailed manual user test | Tester A on Windows/Chrome completed; real Outlook draft, no email sent |
 | Public URL, launch date/time and hosting limitations in `04_Demo.txt` | `https://pxn4.site.je/`; public smoke executed 2026-12-06T18:10:04Z; anti-bot/LinkedIn/mail-client/custom-404 limitations recorded |
-| Meaningful local final commit and archive | Exact local final-package SHA is recorded in `04_Demo.txt`; public repository/tag decision PENDING |
-| Definition of Done | NOT YET CLAIMED — public core site and required independent manual test are verified, but strict-school acceptance, teacher checkpoints, public repository/tag and custom 404 remain open |
+| Meaningful final commit, public repository and archive | Final SHA recorded in `04_Demo.txt`; public repository `https://github.com/pxxxn4/tsis1`; latest `origin/main` synchronization explicitly verified; ZIP archive provided instead of a required Git tag |
+| Definition of Done | NOT YET CLAIMED — public core site, independent manual test and accessible repository are verified; strict-school acceptance, teacher checkpoints and custom-404 configuration remain open |
 
 Observed hosting limitations are a first-visit JavaScript/cookie anti-bot challenge, possible dropping of non-anti-bot query parameters during that redirect, limited response-header control, InfinityFree's current default nested-path 404 document until `.htaccess` is applied, provider availability and mailto dependence on a configured client. LinkedIn may show its own login wall. No custom domain or paid plan is needed.
 
