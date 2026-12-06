@@ -1,0 +1,14 @@
+node_modules/
+.npm-cache/
+.playwright-browsers/
+.venv/
+__pycache__/
+*.pyc
+.playwright/
+test-results/
+playwright-report/
+.DS_Store
+.env
+.env.*
+!.env.example
+*.log
