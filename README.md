@@ -13,7 +13,7 @@ Personal claims come from Kuanysh's CV and explicit instructions. The phone numb
 
 ## Languages and accessibility
 
-English (`en`), Russian (`ru`) and Kazakh (`kk`) cover content, navigation, form validation and page metadata. Language preference is stored locally, never transmitted. The site includes semantic landmarks, keyboard navigation, visible focus, responsive navigation, reduced-motion support and a no-JavaScript English baseline.
+English (`en`), Russian (`ru`) and Kazakh (`kk`) cover content, navigation, form validation and page metadata. Language preference is stored locally, never transmitted. The site includes semantic landmarks, keyboard navigation, visible focus, responsive navigation, reduced-motion support and a no-JavaScript English baseline. Without successful JavaScript/locale initialization, the form and all named controls remain hidden/disabled; direct email stays available and native form submission cannot serialize personal input.
 
 ## Run locally
 
@@ -31,8 +31,7 @@ Development-only tests use Node.js 22.12+ and Playwright:
 ```sh
 npm install
 PLAYWRIGHT_BROWSERS_PATH="$PWD/.playwright-browsers" npx playwright install chromium firefox webkit
-PLAYWRIGHT_BROWSERS_PATH="$PWD/.playwright-browsers" npm test
-npm run test:content
+PLAYWRIGHT_BROWSERS_PATH="$PWD/.playwright-browsers" npm run verify
 ```
 
 Test evidence is generated under `test-results/`; selected desktop/mobile screenshots are copied into `docs/evidence/` by the test configuration. Browser automation verifies behavior, but does not replace the required independent manual test.

@@ -201,7 +201,7 @@ def markdown_flow(text: str):
         if heading:
             flush_paragraph()
             depth = len(heading.group(1))
-            if depth == 1 and seen_first_title:
+            if depth == 1 and seen_first_title and (not flow or not isinstance(flow[-1], PageBreak)):
                 flow.append(PageBreak())
             if depth == 1:
                 seen_first_title = True
@@ -342,6 +342,7 @@ def substitute_ai(source: str):
         source = source.replace(f"{{{{EXCHANGE_{index:02d}_PROMPT}}}}", read_marker(f"ai/exchange-{index:02d}-prompt.md"))
         source = source.replace(f"{{{{EXCHANGE_{index:02d}_RESPONSE}}}}", read_marker(f"ai/exchange-{index:02d}-response.md"))
     source = source.replace("{{FIRST_OUTPUT_MANIFEST}}", read_marker("ai/first-usable-output-sha256.txt"))
+    source = source.replace("{{AI_REVIEW_EVALUATION}}", read_marker("ai-review-evaluation.md"))
     unresolved = re.findall(r"{{[^}]+}}", source)
     if unresolved: raise ValueError(f"Unresolved AI markers: {unresolved}")
     return source
@@ -428,6 +429,18 @@ def generate_figures():
 
 def main():
     RESULTS.mkdir(exist_ok=True)
+    browsers, _ = browser_matrix()
+    print(f"Browser matrix: {len(browsers)} scenarios from {RESULTS / 'playwright-results.json'}")
+    expected_ids = {f"B-{index:02d}" for index in range(1, 31)}
+    missing = sorted(expected_ids - set(browsers))
+    if missing:
+        raise ValueError(f"Full 30-scenario browser result required before PDF build; missing: {missing}")
+    content, _ = content_results()
+    expected_content_ids = {f"C-{index:02d}" for index in range(1, 26)}
+    missing_content = sorted(expected_content_ids - set(content))
+    if missing_content:
+        raise ValueError(f"Run content tests after the browser suite before PDF build; missing: {missing_content}")
+    print(f"Content matrix: {len(content)} checks from {RESULTS / 'content-results.json'}")
     generate_figures()
     build_pdf(DOCS / "01_Report.source.md", ROOT / "01_Report.pdf", "01 — Engineering Report", substitute_report)
     build_pdf(DOCS / "03_AI_Evidence.source.md", ROOT / "03_AI_Evidence.pdf", "03 — AI Workflow Evidence", substitute_ai)

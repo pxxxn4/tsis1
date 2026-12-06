@@ -7,7 +7,7 @@
 **Report date:** 6 December 2026  
 **Project type:** Original static personal portfolio, English / Russian / Kazakh
 
-> **CURRENT STATUS: VERIFIED LOCAL RELEASE CANDIDATE; NOT YET LAUNCHED.** Public InfinityFree HTTPS deployment, final commit/tag, teacher supervision and independent second-person testing remain PENDING. The detailed execution summary is inserted below from machine-readable test output. No claim of teacher approval, manual-user feedback or public availability is made in this revision.
+> **CURRENT STATUS: VERIFIED LOCAL RELEASE CANDIDATE; NOT YET LAUNCHED.** Public InfinityFree HTTPS deployment, public GitHub URL/tag, teacher supervision and independent second-person testing remain PENDING. The detailed execution summary is inserted below from machine-readable test output. No claim of teacher approval, manual-user feedback or public availability is made in this revision.
 
 ## Executive summary
 
@@ -179,7 +179,7 @@ Equality does not depend on three hand-maintained HTML pages. `content.test.js` 
 | Private—not published | Previous-school name, email private messages, customer/staff identities, ERP source/data, repository secrets | Owner chose school privacy; company data has no legitimate public need |
 | Omitted | Phone number, street address, grades, education/identity documents, account credentials | Data minimization and assignment boundaries |
 | Local visitor data | Selected language only | Stored in browser localStorage; no server transmission |
-| Transient visitor input | Name, reply email, message and consent during composition | Remains in DOM memory; never persisted by the app or sent to the website server |
+| Transient visitor input | Name, reply email, message and consent during composition | Form is hidden and all named fields are disabled until translations and behavior initialize. Input then remains in DOM memory; never persisted by the app or sent to the website server |
 
 No photograph of another person and no named third-party private individual is included. Company and product names refer to the owner's factual work and do not imply endorsement. If private photographs are later introduced, assignment restrictions require an authenticated area; this release implements no authentication and therefore should not host them.
 
@@ -244,13 +244,13 @@ The first usable output was generated from the supplied brief, planning and desi
 
 Implementation follows semantic articles, lists, headings, landmarks and native inputs. No unnecessary package enters the public release. Development dependencies exist only to automate Chromium/Firefox/WebKit, accessibility and content checks. No secret, placeholder identity, fabricated project, exposed document or unused external component is included.
 
-`README.md` documents local serving and deployment; `AGENTS.md` fixes project map, conventions and acceptance criteria. `DEPLOYMENT.md` defines the external launch sequence. At this report revision Git initialization and meaningful commit history remain **PENDING owner authorization/repository creation**. A final source ZIP without history is not represented as satisfying the meaningful-commit requirement.
+`README.md` documents local serving and deployment; `AGENTS.md` fixes project map, conventions and acceptance criteria. `DEPLOYMENT.md` defines the external launch sequence. The owner explicitly authorized local Git initialization and four thematic commits: requirements/design, implementation, tests/review and final package. Public GitHub publication, push and repository URL remain external steps unless separately authorized. The final commit identifier is written to `04_Demo.txt` only after it exists; publishing and push are never implied by local history.
 
 # T5. Multilingual and accessible experience
 
 All essential copy, navigation, language status, button labels, form hints and validation, email body labels and page metadata have three locale values. Technology brands, proper names and verified numbers remain consistent intentionally. Correct language codes are `kk`, `ru`, and `en`; UTF-8 is declared. The Kazakh translation uses Kazakh-specific Cyrillic characters and the static source is valid Unicode.
 
-The default semantic document remains English with JavaScript disabled, and the noscript explanation makes that limitation explicit. Language switching is the only JavaScript-dependent reading feature; the layout, all English content and professional links remain available. This progressive-enhancement decision prioritizes robust reading over duplicated pages.
+The default semantic document remains English with JavaScript disabled, and the noscript explanation makes that limitation explicit. The editable form is hidden and its named fields are disabled in that baseline, preventing a native form submit from serializing personal values into a same-origin GET. Only the direct email link stays active. If the locale script fails independently, the same safe form state is kept and mobile navigation returns to the no-JS layout. The layout, all English content and professional links remain available. This progressive-enhancement decision prioritizes robust reading over duplicated pages.
 
 Accessibility relies on native controls, a skip link, one H1 and orderly H2/H3 structure, explicit labels, live language/form statuses, linked error descriptions, `aria-invalid`, first-invalid focus, active states and reduced motion. Browser tests exercise keyboard skip/menu behavior and axe checks run in every language. Automated axe results do not prove every WCAG criterion; independent keyboard/mobile observation remains required.
 
@@ -284,12 +284,12 @@ Additional mapping:
 | NFR-04 privacy/no trackers | C-09, C-14; B-13, B-16 | Owner approval before launch |
 | NFR-05 input/link/resource security | C-10, C-13; B-13, B-15, B-20 | Real HTTPS certificate/headers PENDING |
 | NFR-06 local performance/budget | B-21, B-24 + JSON | Public mobile Lighthouse PENDING |
-| NFR-07 maintainability | C-01–C-05, C-19–C-20; README/AGENTS | Meaningful Git history PENDING |
+| NFR-07 maintainability | C-01–C-05, C-19–C-20; README/AGENTS; four local thematic commits | Public GitHub URL/push PENDING |
 | NFR-08 reliability/browser engines | Common B tests on Chromium/Firefox/WebKit; B-17/18/20/22 | Current deployed Safari/Edge matrix PENDING |
 
 ## 6.3 Automated and manual test boundary
 
-The executable suite covers navigation, language switching, metadata, exact content structure, links, four responsive widths, touch controls, keyboard focus, no-JS behavior, error handling, storage failure, form boundaries/special characters, privacy/no external calls, safe destination attributes, browser console/resources, a trilingual 404, performance budgets and visual evidence. Common behavioral tests execute on all three Playwright engines; axe, performance and duplicate screenshots execute once in Chromium.
+The executable suite covers navigation, language switching, metadata, exact content structure, links, four responsive widths, touch controls, keyboard focus, no-JS behavior and disabled-form privacy, missing-locale fallback, error handling, storage failure, form boundaries/special characters, privacy/no external calls, safe destination attributes, browser console/resources, a trilingual 404 including nested missing-path recovery, performance budgets and visual evidence. Common behavioral tests execute on all three Playwright engines; axe, performance and duplicate screenshots execute once in Chromium.
 
 WebKit downloaded for the current macOS target reports a frozen OS-specific build warning; it is useful independent-engine regression but must not be described as testing the latest two versions of desktop Safari. Actual public Chrome/Firefox/Safari/Edge compatibility and HTTPS remain necessary.
 
@@ -301,9 +301,9 @@ WebKit downloaded for the current macOS target reports a frozen OS-specific buil
 
 ## 6.5 Security, dependability and backup
 
-The source contains no secret values or authentication. Validation is client-side only because the site sends nothing to an application backend; this is not misrepresented as server-side security. The email recipient is fixed, subject/body are length-limited and percent encoded, direct input is never inserted with `innerHTML`, and no dynamic third-party scripts run. Form-ready state is removed after an edit so an old draft cannot be mistaken for new content.
+The source contains no secret values or authentication. Validation is client-side only because the site sends nothing to an application backend; this is not misrepresented as server-side security. The email recipient is fixed, subject/body are length-limited and percent encoded, direct input is never inserted with `innerHTML`, and no dynamic third-party scripts run. Form-ready state is removed after an edit so an old draft cannot be mistaken for new content. Final review identified and the implementation corrected a no-JavaScript native-GET disclosure path: form controls now begin hidden and disabled, and are enabled only after successful initialization. B-17 forces native submission with test values and verifies that disabled fields serialize no personal data; B-30 independently aborts locale content and verifies the safe fallback. Root-relative 404 assets/recovery links are tested through a nested missing route with an actual 404 response; InfinityFree behavior remains a separate required host test.
 
-Source backup requires a non-public repository with controlled sharing or a private archive. Submission source should contain no `.env`, browser downloads, `node_modules` or account files. Before launch the owner should preserve the release ZIP and source separately, initialize the meaningful Git history, and record the final commit/tag only after actual creation.
+A local Git object store now backs the thematic history; an additional private off-machine backup/repository is still recommended before launch. Submission source should contain no `.env`, browser downloads, `node_modules` or account files. Before launch the owner should preserve the release ZIP and source separately, initialize the meaningful Git history, and record the final commit/tag only after actual creation.
 
 # T7. AI workflow and agentic review
 
@@ -329,7 +329,7 @@ The release file set is `index.html`, `404.html` and `assets/`; it requires no b
 | All languages, anchors, assets, forms and mobile layout on public URL | PENDING |
 | Public launch screenshots | PENDING |
 | Public URL, launch date/time and hosting limitations in `04_Demo.txt` | PENDING |
-| Meaningful final Git commit and tag/archive | PENDING Git authorization/repository |
+| Meaningful local final commit and archive | Exact local final-package SHA is recorded in `04_Demo.txt`; public repository/tag decision PENDING |
 | Definition of Done | NOT YET CLAIMED |
 
 Hosting limitations expected for a static release are limited server-header control, dependency on the provider's availability/SSL workflow and mailto behavior. Actual observed limitations must be recorded after launch rather than guessed. No custom domain or paid plan is needed.
@@ -344,7 +344,7 @@ Implementation changed the abstract plan into a single-page system with complete
 
 Testing then replaced the phrase “it works” with executable evidence. Content tests compared every translation key and checked factual anchors, private-data exclusions and JavaScript syntax. Browser scenarios exercised language persistence, section hashes, keyboard focus, mobile menus, multiple widths, malformed input, special characters in mail drafts, localStorage failure, unavailable JavaScript, requests and custom recovery. Automated checks also measured asset size and local browser behavior, while axe supplied a bounded accessibility audit. Findings and corrections are recorded in the defect log rather than erased.
 
-At the time of this pre-release reflection, I have not verified public launch. Consequently, I cannot honestly claim that InfinityFree SSL, hosted forms, public assets or production mobile behavior work yet. Those steps, an independent person’s feedback, teacher supervision and meaningful Git history remain open. The contact form also retains an unavoidable limitation: composing a draft is not delivery and depends on a configured email application.
+At the time of this pre-release reflection, I have not verified public launch. Consequently, I cannot honestly claim that InfinityFree SSL, hosted forms, public assets or production mobile behavior work yet. Those steps, an independent person’s feedback, teacher supervision and a public repository remain open. The contact form also retains an unavoidable limitation: composing a draft is not delivery and depends on a configured email application.
 
 After real deployment, the next improvement is to repeat the full regression on the HTTPS subdomain, measure hosted mobile performance, add public screenshots and complete the feedback/fix loop. A later technical iteration could add a genuinely secure server-side contact channel with spam protection and a threat model, but only if that complexity is justified. For this release, the main lesson is that useful vibe coding comes from controlling context: precise facts, explicit exclusions, reviewable output, executable tests and the willingness to label unresolved evidence as pending.
 

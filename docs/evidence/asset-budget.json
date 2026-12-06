@@ -1,10 +1,10 @@
 {
-  "total": 114067,
+  "total": 115098,
   "limit": 1048576,
   "files": [
     {
       "path": "/",
-      "bytes": 25564
+      "bytes": 25687
     },
     {
       "path": "/assets/css/styles.css",
@@ -12,11 +12,11 @@
     },
     {
       "path": "/assets/js/content.js",
-      "bytes": 49254
+      "bytes": 49507
     },
     {
       "path": "/assets/js/app.js",
-      "bytes": 11475
+      "bytes": 12130
     },
     {
       "path": "/assets/img/favicon.svg",

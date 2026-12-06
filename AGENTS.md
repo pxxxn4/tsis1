@@ -8,9 +8,9 @@ This is Kuanysh Yessimkhan's original personal portfolio for KBTU Software Engin
 
 - Serve locally: `npm run serve` (Python 3 required), then open `http://localhost:4173`.
 - Install development tools with Node.js 22.12+: `npm install`.
-- Run all automated tests: `npm test`.
+- Run all automated tests and preserve both evidence files in the right order: `npm run verify` (browser suite first, then content checks).
 - Run content parity checks only: `npm run test:content`.
-- Rebuild report PDFs: `npm run docs` (create `.venv` and install `reportlab pillow`; see `scripts/build_documents.py`).
+- Rebuild report PDFs only after a full 30-scenario browser run: `npm run docs` (create `.venv` and install `reportlab pillow`; see `scripts/build_documents.py`).
 - Rebuild safe source/public ZIPs and checksums: `npm run package` after PDFs/tests are current.
 
 Do not install runtime dependencies: the published website needs only `index.html`, `404.html`, and `assets/`.
@@ -33,7 +33,7 @@ Use two-space indentation in HTML/CSS/JS. Keep content in `content.js`, presenta
 - All main navigation and form messages work in every language.
 - Keyboard navigation, visible focus, semantic landmarks and reduced motion are preserved.
 - No horizontal overflow at 320, 375, 768 or 1440 CSS pixels.
-- Contact form validates locally and only creates a `mailto:` URL after valid input and consent.
+- Contact form validates locally and only creates a `mailto:` URL after valid input and consent. Without successful JS/locale initialization it stays hidden with all named controls disabled so native submission cannot serialize personal input.
 - The site has no runtime network dependencies and no browser-console errors.
 - Source references and traceability remain synchronized with tests and actual results.
 

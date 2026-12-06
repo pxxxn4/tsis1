@@ -3,6 +3,15 @@
 
   document.documentElement.classList.add("js");
 
+  if (!window.portfolioContent) {
+    document.documentElement.classList.remove("js");
+    const form = document.querySelector("#contact-form");
+    if (form) form.hidden = true;
+    const status = document.querySelector("#language-status");
+    if (status) status.textContent = "Language content could not be loaded. The English page and direct contact links remain available.";
+    return;
+  }
+
   const supportedLanguages = ["kk", "ru", "en"];
   const storageKey = "ky-portfolio-language-v1";
   const recipient = "k_yessimkhan@proton.me";
@@ -128,6 +137,18 @@
     navigation.dataset.open = String(open);
   }
 
+  function focusFragment(target) {
+    if (!target) return;
+    const hash = `#${target.id}`;
+    target.setAttribute("tabindex", "-1");
+    target.focus({ preventScroll: false });
+    try {
+      window.history.pushState(window.history.state, "", hash);
+    } catch {
+      window.location.hash = hash;
+    }
+  }
+
   if (menuToggle && navigation) {
     setMenu(false);
     menuToggle.addEventListener("click", () => {
@@ -138,11 +159,9 @@
       if (!link) return;
       const wasOpen = menuToggle.getAttribute("aria-expanded") === "true";
       const target = document.querySelector(link.getAttribute("href"));
+      if (wasOpen && target) event.preventDefault();
       setMenu(false);
-      if (wasOpen && target) {
-        target.setAttribute("tabindex", "-1");
-        window.requestAnimationFrame(() => target.focus({ preventScroll: true }));
-      }
+      if (wasOpen) focusFragment(target);
     });
     document.addEventListener("keydown", (event) => {
       if (event.key === "Escape" && menuToggle.getAttribute("aria-expanded") === "true") {
@@ -159,9 +178,9 @@
 
   const skipLink = document.querySelector(".skip-link");
   if (skipLink) {
-    skipLink.addEventListener("click", () => {
-      const target = document.querySelector(skipLink.getAttribute("href"));
-      if (target) window.requestAnimationFrame(() => target.focus({ preventScroll: true }));
+    skipLink.addEventListener("click", (event) => {
+      event.preventDefault();
+      focusFragment(document.querySelector(skipLink.getAttribute("href")));
     });
   }
 
@@ -306,11 +325,12 @@
     });
   }
 
-  if (!window.portfolioContent) {
-    announce("Language content could not be loaded. The English page and direct contact links remain available.");
-    return;
-  }
-
   applyLanguage(initialLanguage(), { shouldAnnounce: false });
+  if (form) {
+    Object.values(fields).forEach((field) => { field.disabled = false; });
+    const submitButton = form.querySelector("button[type='submit']");
+    if (submitButton) submitButton.disabled = false;
+    form.hidden = false;
+  }
   updateMessageCount();
 })();

@@ -5,6 +5,7 @@ import vm from "node:vm";
 import { spawnSync } from "node:child_process";
 
 const root = process.cwd();
+fs.mkdirSync(path.join(root, "test-results"), { recursive: true });
 const html = fs.readFileSync(path.join(root, "index.html"), "utf8");
 const sandbox = { window: {} };
 vm.createContext(sandbox);
@@ -83,6 +84,8 @@ check("C-12", "NFR-03", () => {
 });
 check("C-13", "NFR-05", () => {
   assert.ok(!/<\w+[^>]*\son\w+\s*=/i.test(html), "Inline event handler found");
+  assert.match(html, /<form class="contact-form" id="contact-form" novalidate hidden>/);
+  assert.equal((html.match(/<(?:input|textarea|button)\b[^>]*\bdisabled\b/g) || []).length >= 5, true);
   assert.match(html, /Content-Security-Policy/);
   assert.match(html, /name="referrer" content="no-referrer"/);
 });

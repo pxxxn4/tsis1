@@ -37,9 +37,9 @@ def main():
         *public_files,
         "README.md", "AGENTS.md", "LICENSE", "THIRD_PARTY_NOTICES.md",
         "package.json", "package-lock.json", "playwright.config.js",
-        "DEPLOYMENT.md", "MANUAL_TEST.md", "SUPERVISION.md", "04_Demo.txt",
+        "DEPLOYMENT.md", "MANUAL_TEST.md", "SUPERVISION.md", "04_Demo.txt", "NEXT_STEPS_RU.md",
         "tests", "scripts", "docs", "test-results/content-results.json",
-        "test-results/playwright-results.json",
+        "test-results/playwright-results.json", "test-results/archive",
     ]
     public = archive("InfinityFree-release.zip", public_files)
     source = archive("02_Source.zip", source_files, prefix="02_Source/")

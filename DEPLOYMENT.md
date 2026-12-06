@@ -11,7 +11,7 @@ This checklist separates what is already implemented locally from actions requir
 
 ## 2. Create a meaningful repository history
 
-The working project does not include a Git repository unless explicitly initialized by the owner/agent. Required repository evidence cannot be fabricated. Create a GitHub repository and preserve meaningful commits for requirements/design, implementation, tests/review and release. Add the repository URL to `04_Demo.txt` and the report. If OpenCode is authorized to initialize Git and make commits, verify the resulting log before submission.
+The owner explicitly authorized local Git initialization and four thematic commits for requirements/design, implementation, tests/review and the final package. Local history does not itself provide a shareable GitHub URL. Create the GitHub remote, inspect `git log`, add the repository URL to `04_Demo.txt` and the report, and record the final commit/tag after the actual release. No push is performed without separate authorization.
 
 ## 3. Create the free host
 

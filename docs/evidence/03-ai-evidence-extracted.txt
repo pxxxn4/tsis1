@@ -1,0 +1,847 @@
+PAGES: 28
+
+===== PAGE 1 =====
+
+Software Engineering — TSIS #01
+AI Workflow and Agentic Review Evidence
+Student: Kuanysh Yessimkhan
+Student ID: 24B031025
+Date: 6 December 2026
+Tool: OpenCode — Kurumi by Blink, main coding agent and focused subagents
+This document preserves six meaningful AI exchanges and evaluates how their output was used. No model/version label beyond the visible assistant/tool identity is invented. The exchanges are real work records: planning, design, initial implementation, testing, debugging and final agentic review. Personal facts originate from the user and supplied CV, not from generated example content.
+Verification and evidence map
+ Exchange
+Engineering purpose
+Output used / verified against
+AI-01 Requirements & Agile plan
+Scope, risks, requirements, stories, backlog, trace strategy
+docs/01_Report.source.md; C/B tests; corrected rather than copied default and no-JS assumptions
+AI-02 Architecture & multilingual design
+Components, Mermaid, accessibility, storage/mailto design
+Current source and diagrams; factual placeholder content rejected; progressive English baseline added
+AI-03 First usable implementation
+Complete initial source files
+docs/ai/first-usable-output.zip; SHA-256 manifest; later results kept separate
+AI-04 Independent testing review
+Find weak oracles and missing coverage
+Expanded C-21–C-25 and B-26–B-30 plus stronger B-06/B-08/B-17–B-22/B-27–B-30
+AI-05 Debugging review
+Classify defects and validate corrections
+Current app/CSS/tests/config; local run and exact environment diagnosis
+AI-06 Final agentic review
+Requirements, security, accessibility and maintainability findings
+Exact findings, verified corrections and final regression evidence
+                  External status is explicit throughout: no public HTTPS URL, teacher approval, second-person feedback or mail-delivery claim is generated. The complete first usable output is a file archive, not truncated chat code. Later archive entries supplement rather than rewrite the initial prompt/output record.
+ 03 — AI Workflow Evidence | Kuanysh Yessimkhan | 24B031025 Page 1
+
+
+===== PAGE 2 =====
+
+SOFTWARE ENGINEERING — TSIS #01 06 DEC 2026
+AI-01 — Requirements baseline and Agile planning
+Prompt summary: Provide scope/audience/risks/exclusions, at least 8 functional and 6 non-functional requirements, 6 user stories with Given/When/Then and stable IDs, prioritized backlog and two iterations, using only approved personal facts and marking teacher feedback pending.
+Output used: Requirements taxonomy, most factual checks, risk framing and testable acceptance structure. Problems found: The plan suggested forced Kazakh default, no-JS language links and a 10-character message despite the actual design choosing preference-based default, English no-JS baseline and 20-character minimum. Changes made: Accepted the engineering structure; corrected those behaviors explicitly; expanded to 10 FR, 8 NFR and 7 stories.
+Verification: Report requirements, content tests, browser matrix and traceability table.
+Exact initial prompt
+You are a subagent spawned by another session. Act as the requirements-planning AI for an individual KBTU Software Engineering TSIS project. Do not edit files. Produce a concise but complete planning response I can implement and later quote verbatim in AI evidence. Context: a truthful personal portfolio for Kuanysh Yessimkhan, Student ID 24B031025, third-year KBTU student, major Computer Systems and Software (CSS; Russian ВТиПО), 2024–2028. It must be an original static website compatible with InfinityFree, semantic HTML/CSS/vanilla JS, no runtime packages and no authentication. Mandatory Kazakh, Russian and English for all essential content, labels, validation and metadata; desktop/mobile responsive and accessible. Content: education at KBTU; previous school intentionally omitted for privacy; selected learning areas (algorithms/data structures, system programming, system design, DevOps, web development, HPC/multiprocessor systems) without falsely claiming all are completed; backend experience at Astral Computers/Astral since Aug 2025 using TypeScript, Next.js, PostgreSQL, Prisma; ERP modules for inventory/procurement/PC assembly/sales/CRM/finance; Excel-to-PostgreSQL migration; Telegram integrations and bots with Claude Haiku, serving 200+ customers and 4 staff since Jan 2026; ERP testing/support with 447 sales, 1,217 purchases and 1,446 financial transactions recorded; WALLHACK/SkyPAD ApS ARG concept consulting Dec 2024–Jan 2025; practical and foundational technical skills from the supplied facts; hobbies computer hardware, AI and cars; goal backend developer with DevOps/MLOps/SecOps learning. Public contacts GitHub pxxxn4, Telegram @pxxxn4, LinkedIn Kuanysh Yessimkhan and k_yessimkhan@proton.me. Never publish phone, street address, grades, documents or third-party private information. Required assignment: at least 8 functional requirements, 6 non-functional requirements covering responsiveness, usability, accessibility, privacy, security, performance, maintainability; at least 6 user stories with stable IDs and Given/When/Then criteria; prioritized backlog and two iterations with teacher checkpoint fields clearly marked pending rather than fabricated. Give IDs, testable wording, priority and dependencies where useful. Return: (1) scope/audience/goals/risks/exclusions, (2) 10 FRs and 8 NFRs, (3) 7 user stories each with 2–3 acceptance criteria, (4) prioritized backlog across iteration 1 and 2, (5) a traceability/testing approach. Keep total under 2,300 words.
+Complete AI response
+ 03 — AI Workflow Evidence | Kuanysh Yessimkhan | 24B031025 Page 2
+
+
+===== PAGE 3 =====
+
+SOFTWARE ENGINEERING — TSIS #01 06 DEC 2026
+1. Scope, audience, goals, risks and exclusions
+Scope. Build an original, static personal portfolio for Kuanysh Yessimkhan, deployable on InfinityFree using semantic HTML, shared CSS and vanilla JavaScript only. No runtime packages, frameworks, authentication, server-side application or database. Provide complete Kazakh, Russian and English versions, responsive layouts, accessible navigation, localized metadata and privacy-conscious contact options.
+Audience. KBTU teachers/assessors, potential employers and collaborators, and general visitors who may use Kazakh, Russian or English on desktop or mobile devices.
+Goals.
+• Present a truthful, professionally useful account of education, practical experience, current learning and career direction.
+• Demonstrate frontend fundamentals without misrepresenting the portfolio itself as a backend project. • Make experience, interests and public contacts easy to find in all three languages.
+• Provide reproducible acceptance criteria and traceability for the TSIS assignment.
+Principal risks and controls.
+• Translation drift: use a three-language content checklist and review every change across all versions.
+• Overstatement: distinguish practical experience from areas still being learned; do not imply independent verification, completion or employment beyond the supplied facts.
+• Privacy/confidentiality: publish only approved personal facts and public contacts; exclude customer data, internal ERP details and confidential ARG concepts.
+• Hosting/browser limitations: test the deployed static site with JavaScript disabled and across target browsers; provide direct email/contact links if the mail composer cannot open.
+• External-link or mail-client failure: check links before release and never display a false “message sent” confirmation.
+Exclusions. Previous school history is intentionally omitted for privacy. Never publish phone number, street address, grades, identity/education documents, customer information or other third-party private information. No trackers, authentication, copied design presented as original, unsupported skill claims, confidential WALLHACK/SkyPAD details, or fabricated teacher feedback/checkpoints.
+ 03 — AI Workflow Evidence | Kuanysh Yessimkhan | 24B031025 Page 3
+
+
+===== PAGE 4 =====
+
+SOFTWARE ENGINEERING — TSIS #01 06 DEC 2026
+2. Requirements
+Functional requirements
+  ID
+Pri.
+Testable requirement
+Dependencies
+FR-01
+P0
+Provide Kazakh as the default plus Russian and English versions. A visible language switch shall preserve the requested section where feasible. Every essential content item, navigation label, control, status and validation message shall have equivalent text in all three languages.
+None
+FR-02
+P0
+Use semantic header, nav, main, section headings and footer to present Kuanysh Yessimkhan, Student ID 24B031025, third-year KBTU student, major Computer Systems and Software (CSS; Russian: ВТиПО), 2024–2028. Do not include previous-school information.
+FR-01
+FR-03
+P0
+Present algorithms/data structures, system programming, system design, DevOps, web development and HPC/multiprocessor systems as selected learning areas with honest statuses such as foundational, in progress or planned—not as universally completed. Separately list practical/foundational skills evidenced by the supplied experience, hobbies and career goal.
+FR-01
+FR-04
+P0
+Describe backend experience at Astral Computers/Astral since August 2025, using TypeScript, Next.js, PostgreSQL and Prisma; ERP work covering inventory, procurement, PC assembly, sales, CRM and finance; and Excel-to-PostgreSQL migration.
+FR-01
+FR-05
+P0
+State that Telegram integrations and bots using Claude Haiku have served 200+ customers and 4 staff since January 2026. Describe ERP testing/support using the recorded figures 447 sales, 1,217 purchases and 1,446 financial transactions, without exposing underlying records.
+FR-04
+FR-06
+P0
+Include WALLHACK/SkyPAD ApS ARG concept consulting, December 2024–January 2025, describing only concept consultancy—not implementation or employment—and no confidential concept material.
+FR-01
+FR-07
+P0
+Provide working public contacts: GitHub pxxxn4, Telegram @pxxxn4, LinkedIn Kuanysh Yessimkhan using its verified public URL, and k_yessimkhan@proton.me. Include no prohibited personal fields.
+FR-01
+FR-08
+P0
+Provide usable desktop/mobile navigation with keyboard-operable controls and clear current-language/current-section states. Core content, language links and contacts shall remain available with JavaScript disabled.
+FR-02
+FR-09
+P0
+Supply localized document titles, meta descriptions and social-preview text for each language, with the correct HTML lang value (kk, ru, en). Metadata must not introduce claims absent from visible content.
+FR-01
+FR-10
+P1
+Provide a static email composer that validates required name, valid email format and a message of 10–2,000 characters. Show localized inline errors, focus the first invalid field and open no mail client on invalid input. On valid input, percent-encode a mailto: draft; do not send/store data or claim delivery. Without JS, expose the direct email link.
+FR-01, FR-07
+                           03 — AI Workflow Evidence | Kuanysh Yessimkhan | 24B031025 Page 4
+
+
+===== PAGE 5 =====
+
+SOFTWARE ENGINEERING — TSIS #01 06 DEC 2026
+Non-functional requirements
+  ID
+Pri.
+Testable requirement
+NFR-01 — Responsiveness
+P0
+At 320, 768 and 1440 CSS-pixel widths, all content and controls shall remain usable without horizontal page scrolling, clipped text or overlapping elements. Touch targets shall be at least 44×44 CSS px.
+NFR-02 — Usability
+P0
+Language and primary sections shall be reachable in one interaction from any page. Navigation terminology and layout shall remain consistent across languages; external/contact actions shall be clearly identified and no functionality shall depend solely on hover.
+NFR-03 — Accessibility
+P0
+Target WCAG 2.2 AA: logical headings/landmarks, full keyboard operation, visible focus, meaningful link text and image alternatives, text contrast ≥4.5:1 and large-text/UI contrast ≥3:1, programmatic errors, and respect for reduced-motion preferences.
+NFR-04 — Privacy
+P0
+No phone, street address, grades, documents, previous school or third-party private data shall appear in visible content, source or metadata. Use no analytics, tracking cookies or third-party embeds; the composer shall not transmit or persist input.
+NFR-05 — Security
+P0
+Serve the deployed site over HTTPS; contain no secrets; encode mail-composer input rather than injecting HTML; use safe DOM methods; and apply rel="noopener noreferrer" to applicable new-tab external links.
+NFR-06 — Performance
+P0
+Use system fonts and optimized local assets, with no framework/runtime package. Each initial page shall transfer ≤1 MiB, achieve mobile Lighthouse performance ≥90, LCP ≤2.5 s and CLS ≤0.1 under the documented test configuration.
+NFR-07 — Maintainability
+P1
+Keep shared CSS/JS separate from language pages, use consistent IDs/classes and localized file structure, avoid unnecessary dependencies, and document a checklist requiring corresponding updates to all three languages.
+NFR-08 — Compatibilit y/reliability
+P0
+The deployed InfinityFree site shall work without a build step, runtime package, authentication or backend API in the latest two major versions of Chrome, Firefox, Safari and Edge. Direct section URLs, refresh and JS-disabled reading shall produce no broken functionality.
+                      03 — AI Workflow Evidence | Kuanysh Yessimkhan | 24B031025 Page 5
+
+
+===== PAGE 6 =====
+
+SOFTWARE ENGINEERING — TSIS #01 06 DEC 2026
+3. User stories and acceptance criteria
+US-01 — Trilingual visitor: As a visitor, I want my chosen language so that I can understand the complete
+portfolio.
+• US-01-AC-1: Given any portfolio section, when I select Kazakh, Russian or English, then equivalent essential content, controls and messages appear in that language and the section remains identifiable.
+• US-01-AC-2: Given a selected language version, when I inspect its document settings, then its title, description, social text and HTML lang match that language.
+US-02 — Teacher/assessor: As an assessor, I want accurate education and learning status so that I can evaluate the truthfulness of the portfolio.
+• US-02-AC-1: Given the education section, when I read it, then it shows KBTU, Student ID 24B031025, third-year status, CSS/ВТиПО and 2024–2028, with no previous-school entry.
+• US-02-AC-2: Given the learning section, when I inspect all six learning areas, then each has an honest status and none is presented as completed solely because it is listed.
+US-03 — Technical recruiter: As a recruiter, I want concrete professional evidence so that I can assess backend experience.
+• US-03-AC-1: Given the Astral section, when I review it, then its dates, four technologies, six ERP areas and Excel-to-PostgreSQL migration match FR-04.
+• US-03-AC-2: Given the integrations/support content, when I review it, then it includes Claude Haiku, 200+ customers, 4 staff, January 2026 and all three exact transaction totals without private records.
+US-04 — General reviewer: As a reviewer, I want a balanced profile so that I can understand Kuanysh’s breadth and direction.
+• US-04-AC-1: Given the other-experience section, when I read it, then WALLHACK/SkyPAD ApS ARG concept consulting and December 2024–January 2025 are stated without claiming implementation.
+• US-04-AC-2: Given the skills/profile sections, when I read them, then practical TypeScript/JavaScript, Next.js, PostgreSQL, Prisma, migration, integration and testing/support abilities are distinguished from foundational learning; hardware, AI and cars are listed as hobbies; and the goal is backend developer while learning DevOps, MLOps and SecOps.
+US-05 — Mobile/keyboard user: As a mobile or keyboard user, I want reliable navigation so that I can reach every section.
+• US-05-AC-1: Given a 320 px-wide viewport, when I navigate all sections and controls, then there is no clipped content or horizontal page scrolling.
+• US-05-AC-2: Given keyboard-only input or disabled JavaScript, when I traverse the site, then landmarks, focus order, language links, section links and contacts remain usable.
+US-06 — Privacy-conscious visitor: As a visitor, I want safe public contact options without unwanted disclosure or tracking.
+• US-06-AC-1: Given the contacts section, when I activate each link, then it resolves to the specified GitHub, Telegram, verified LinkedIn or email destination.
+• US-06-AC-2: Given rendered pages, source and metadata, when I inspect them, then no excluded private data, analytics, trackers or third-party embeds are present.
+US-07 — Email sender: As a visitor, I want validated email composition so that errors are clear and no false delivery claim occurs.
+• US-07-AC-1: Given empty or invalid composer fields, when I submit in any language, then localized errors appear, the first invalid field receives focus and no mail client opens.
+• US-07-AC-2: Given valid input, when I submit, then an encoded email draft opens without a “sent” message or site-side storage; with JS disabled, the direct email address remains available.
+ 03 — AI Workflow Evidence | Kuanysh Yessimkhan | 24B031025 Page 6
+
+
+===== PAGE 7 =====
+
+SOFTWARE ENGINEERING — TSIS #01 06 DEC 2026
+4. Prioritized backlog and iterations
+Priority: P0 = required for a credible first release; P1 = required for final acceptance but sequenced after core
+content.
+Iteration 1 — Truthful trilingual core
+  Order/ID
+Pri.
+Backlog item
+Requirements
+Dependencies
+B-01
+P0
+Create semantic three-language static shell, language switching and localized metadata.
+FR-01, FR-09, NFR-08
+None
+B-02
+P0
+Add identity, education, learning statuses, Astral experience/evidence, ARG consulting, skills, hobbies and career goal.
+FR-02–FR-06
+B-01
+B-03
+P0
+Add verified public contacts and conduct prohibited-data/tracking review.
+FR-07, NFR-04
+B-01
+B-04
+P0
+Implement responsive navigation, progressive enhancement and baseline accessibility.
+FR-08, NFR-01–NFR-03
+B-01, B-02
+B-05
+P0
+Deploy to InfinityFree and smoke-test HTTPS, URLs, refresh and JS-disabled access.
+NFR-08
+B-01–B-04
+                 Teacher checkpoint 1 — Review date: PENDING; teacher feedback: PENDING; approval/status: PENDING; requested changes: PENDING; teacher evidence/reference: PENDING.
+Iteration 2 — Validated contact and quality assurance
+ Order/ID
+Pri.
+Backlog item
+Requirements
+Dependencies
+B-06
+P1
+Add and test the trilingual static mail composer and no-JS fallback.
+FR-10, NFR-04, NFR-05
+B-03
+B-07
+P0
+Complete accessibility/usability review and resolve keyboard, contrast, responsive and error-identification defects.
+NFR-01–NFR-03
+B-04, B-06
+B-08
+P1
+Optimize assets, perform security/privacy review and document the maintenance/language-update checklist.
+NFR-04–NFR-07
+B-05, B-06
+B-09
+P0
+Run final cross-browser/deployment regression and complete requirement-to-test evidence.
+All
+B-06–B-08
+                Teacher checkpoint 2 — Review date: PENDING; teacher feedback: PENDING; approval/status: PENDING; requested changes: PENDING; teacher evidence/reference: PENDING.
+Pending fields must remain unchanged until real teacher input exists.
+ 03 — AI Workflow Evidence | Kuanysh Yessimkhan | 24B031025
+Page 7
+
+
+===== PAGE 8 =====
+
+SOFTWARE ENGINEERING — TSIS #01 06 DEC 2026
+5. Traceability and testing approach
+ Requirement group
+Stories
+Backlog
+Verification
+FR-01, FR-09
+US-01
+B-01, B-09
+Three-language content checklist; metadata/source inspection
+FR-02, FR-03
+US-02, US-04
+B-02
+Fact-by-fact education/status review in all languages
+FR-04, FR-05
+US-03
+B-02
+Compare every date, technology, module and metric with supplied facts
+FR-06
+US-04
+B-02
+Check wording and dates; confirm no confidential implementation claim
+FR-07, FR-10
+US-06, US-07
+B-03, B-06
+Link checks; invalid/valid/boundary input tests; JS-disabled fallback
+FR-08
+US-05
+B-04, B-05
+Keyboard walkthrough, mobile navigation and JS-disabled test
+NFR-01–NFR-03
+US-05, US-07
+B-04, B-07
+320/768/1440 testing, keyboard and screen-reader smoke test, HTML/accessibility audit
+NFR-04, NFR-05
+US-06, US-07
+B-03, B-08
+Rendered/source/metadata privacy scan; external-link and input-encoding tests
+NFR-06–NFR-08
+US-05, US-07
+B-01, B-05, B-08, B-09
+Lighthouse under recorded conditions, asset-size check and deployed browser matrix
+                         Record each test as requirement ID   acceptance criterion   environment   expected result   actual result   pass/fail evidence. Final acceptance requires every criterion to pass in all applicable languages, no unresolved P0 defects, and successful verification on the public InfinityFree deployment—not merely a local preview.
+ 03 — AI Workflow Evidence | Kuanysh Yessimkhan | 24B031025 Page 8
+
+
+===== PAGE 9 =====
+
+SOFTWARE ENGINEERING — TSIS #01 06 DEC 2026
+AI-02 — Architecture and multilingual design
+Prompt summary: Propose sitemap, responsive wireframes, editable use-case/component Mermaid, navigation and language persistence, design trade-offs, accessibility/security and error handling for a static personal site. Output used: Component separation, localStorage guard, safe DOM methods, native controls, focus/error behavior and mailto fallback logic.
+Problems found: The response incorrectly introduced a different person, dummy email, invented projects, JS-dependent body content and example metadata. None of those facts could be published.
+Changes made: Rejected all unrelated biographical content; used the owner/CV facts; retained full semantic English HTML and translated it progressively. Mermaid models were adapted to actual sections/components. Verification: docs/diagrams/, index source, C-06–C-25, B-01–B-29.
+Exact initial prompt
+You are a subagent spawned by another session. Act as the software designer for an original KBTU personal portfolio. Do not edit files. Return a concise, actionable design (max 1,800 words) suitable for quoting verbatim as AI evidence. Requirements: static InfinityFree-compatible site using semantic HTML, maintainable CSS and vanilla JavaScript; complete English/Russian/Kazakh content and language switching for navigation, buttons, validation and document metadata; responsive desktop/mobile; accessible keyboard/focus/reduced-motion behavior; personal content about a backend-focused third-year KBTU student; no authentication and no server datastore; contact form only composes a mailto URL client-side and clearly discloses this. Content data should be separate from presentation. Include: (1) sitemap (single-page sections plus privacy section), (2) desktop/mobile low-fidelity wireframe descriptions, (3) Mermaid source for a use-case diagram with visitor actions including selecting a language, navigating, viewing portfolio content, composing contact email and reading privacy, (4) Mermaid source for a component diagram including index.html, content.js, app.js, styles.css, localStorage, DOM/mail client, (5) navigation/language persistence/metadata design, (6) at least two design decisions with tradeoffs, (7) accessibility/security/error-handling details. Do not use external frameworks, fonts, analytics, cookies or trackers. Avoid making unverified implementation/test claims.
+Complete AI response
+ 03 — AI Workflow Evidence | Kuanysh Yessimkhan | 24B031025
+Page 9
+
+
+===== PAGE 10 =====
+
+SOFTWARE ENGINEERING — TSIS #01 06 DEC 2026
+KBTU Personal Portfolio — Proposed Design Specification
+Status: design proposal only; no implementation or testing is claimed. The working name Ayan Sarsenov, address ayan.sarsenov@example.com, and project descriptions below are original draft content. Replace them with verified personal information before publication.
+1. Architecture and sitemap
+Build one static index.html deployable directly to InfinityFree, supported by content.js, app.js, and styles.css. Use no build step, framework, external font, analytics, cookie, tracker, authentication, API, or server datastore.
+content.js contains all editable copy, translations, project records, metadata, and contact addresses in one structured object: meta, nav, controls, sections, form, errors, and privacy. app.js renders content and behavior; index.html provides semantic regions, controls, and templates. Use external deferred scripts and textContent, not HTML-string injection.
+Single-page anchor sitemap:
+• #home — hero, short introduction, “View projects” action.
+• #about — third-year KBTU background and development approach.
+• #projects — two detailed project cards, without fabricated deployment links. • #skills — backend, database, and engineering skills.
+• #contact — invitation and mail-composition form.
+• #privacy — localStorage, hosting-request, and email disclosure.
+The header contains branding, anchor navigation, and language selection. The footer repeats Privacy and the direct email link.
+2. Low-fidelity wireframes
+Desktop: centered, maximum-width container; top row [Ayan Sarsenov] [Home About Projects Skills Contact Privacy] [Language select]. Hero uses [heading + summary + button], followed by vertically stacked sections. Projects appear as a two-column card grid; Skills as compact grouped lists. Contact uses [introduction | form], with the disclosure immediately before the submit button. Privacy remains a readable single column. Portfolios do not need decorative imagery.
+Mobile: single column with [brand] [language] [menu button]; expanding the native button-controlled menu reveals vertically stacked anchors. Hero actions stretch to a comfortable touch width. Projects, skills, contact fields, and privacy stack in document order. Submit and resulting email-draft link remain visible without horizontal scrolling. The layout is mobile-first, using CSS Grid/Flexbox, content-driven breakpoints, fluid system-font typography, custom properties, and approximately 44px minimum interactive targets.
+3. Use-case diagram — Mermaid source
+ flowchart LR V((Visitor))
+subgraph S["Static KBTU portfolio"]
+U1(["Select English, Russian, or Kazakh"]) U2(["Navigate to a section"])
+U3(["View biography, projects, and skills"]) U4(["Enter and validate contact details"]) U5(["Compose a contact email"])
+U6(["Read privacy information"])
+end
+V --> U1
+V --> U2
+V --> U3
+V --> U4
+V --> U6
+U4 --> U5
+U2 -.-> U3
+U1 -.->|translates controls, content, validation, and metadata| U3
+ 03 — AI Workflow Evidence | Kuanysh Yessimkhan | 24B031025 Page 10
+
+
+===== PAGE 11 =====
+
+SOFTWARE ENGINEERING — TSIS #01
+06 DEC 2026
+4. Component diagram — Mermaid source
+5. Complete draft content
+Shared controls and navigation
+Language option names remain endonyms: English, Русский, Қазақша. English
+• Metadata: title “Ayan Sarsenov — Backend Development | KBTU”; description “Portfolio of a third-year KBTU student focused on backend development, databases, and reliable web services.”
+• Home: “Backend-focused KBTU student.” “I am a third-year student at Kazakh-British Technical University. I build server-side applications, design APIs, and work with databases, turning coursework into reliable software.”
+• About: “I am deepening my knowledge of Node.js, SQL, and networking. I value clear API contracts, predictable error handling, and readable, maintainable code.”
+• Projects: “Task REST API — A coursework project for organizing tasks, featuring input validation, relational storage, and structured error responses. Node.js, PostgreSQL, Git.” “Library Catalogue — A data model and search queries for a coursework catalogue, with practice in transactions and indexes. SQL, PostgreSQL.”
+• Skills: “Node.js and JavaScript; SQL and PostgreSQL; REST API design; Git; foundations of Docker, Linux, and automated testing.”
+• Contact: “I am open to backend internships, team coursework, and junior project collaborations.”
+• Form labels: Name; Email for reply; Subject; Message. Help: “All fields are required. Limits: name 100, email
+254, subject 150, message 2,000 characters.”
+• Disclosure: “This form does not send or store your message. It creates an email-draft link in your browser. Your mail application opens only when you activate that link, and you choose whether to send the message.”
+• Errors/status: “This field is required.” “Enter a valid email address.” “Shorten this field to its stated character limit.” “Your draft link is ready. This site has not sent anything.” “Your language choice could not be saved, but it remains active for this visit.”
+• Privacy: “This site has no accounts, analytics, cookies, or trackers. Only your explicitly selected language is stored in this browser’s localStorage. Form entries are not saved or transmitted by the site. Static hosting receives ordinary connection requests and may process standard connection data under its own policies. Your email application receives the draft only after you activate its link; nothing is sent until you choose Send. Clear this site’s browser data to remove the saved language.”
+Russian
+• Metadata: title «Аян Сарсенов — Backend-разработка | КБТУ»; description «Портфолио студента третьего
+курса КБТУ: backend-разработка, базы данных и надёжные веб-сервисы».
+ flowchart LR
+H["index.html<br/>semantic structure and templates"] --> CSS["styles.css<br/>responsive accessible
+presentation"]
+H --> D["content.js<br/>EN RU KK content data"]
+H --> A["app.js<br/>rendering and interaction controller"]
+D -->|content object| A
+A -->|text, attributes, headings, metadata| DOM["DOM"]
+CSS --> DOM
+A -->|guarded getItem and setItem| LS[("localStorage<br/>language preference only")] A -->|validated, encoded mailto URL| DOM
+DOM -->|visitor activates draft link| MC["Visitor's mail client"]
+  Language
+Controls and navigation
+EN
+Skip to content; Language; Open menu; Close menu; View projects; Compose email; Open email draft. Nav: Home, About, Projects, Skills, Contact, Privacy.
+RU
+Перейти к содержимому; Язык; Открыть меню; Закрыть меню; Смотреть проекты; Создать письмо; Открыть черновик письма. Nav: Главная, Обо мне, Проекты, Навыки, Контакты, Конфиденциальность.
+KK
+Негізгі мазмұнға өту; Тіл; Мәзірді ашу; Мәзірді жабу; Жобаларды көру; Хат жасау; Хат жобасын ашу. Nav: Басты бет, Өзім туралы, Жобалар, Дағдылар, Байланыс, Құпиялылық.
+           03 — AI Workflow Evidence | Kuanysh Yessimkhan | 24B031025 Page 11
+
+
+===== PAGE 12 =====
+
+SOFTWARE ENGINEERING — TSIS #01 06 DEC 2026
+• Home: «Студент КБТУ с фокусом на backend.» «Я студент третьего курса Казахско-Британского технического университета. Разрабатываю серверные приложения и API, работаю с базами данных и превращаю учебные проекты в надёжное программное обеспечение.»
+• About: «Сейчас я углубляю знания Node.js, SQL и сетевых основ. Мне важны понятные API-контракты, предсказуемая обработка ошибок и читаемый, удобный в сопровождении код.»
+• Projects: «REST API для задач — Учебный проект для организации задач: проверка входных данных, реляционное хранение и структурированные ответы об ошибках. Node.js, PostgreSQL, Git.» «Каталог библиотеки — Модель данных и поисковые запросы для учебного каталога, практика транзакций и индексов. SQL, PostgreSQL.»
+• Skills: «Node.js и JavaScript; SQL и PostgreSQL; проектирование REST API; Git; основы Docker, Linux и автоматизированного тестирования.»
+• Contact: «Я открыт к backend-стажировкам, командным учебным проектам и сотрудничеству на junior-уровне.»
+• Form labels: Имя; Электронная почта для ответа; Тема; Сообщение. Help: «Все поля обязательны. Лимиты: имя — 100, почта — 254, тема — 150, сообщение — 2000 символов.»
+• Disclosure: «Форма не отправляет и не сохраняет сообщение. Она создаёт ссылку на черновик письма в браузере. Почтовая программа открывается только после перехода по ссылке, а решение об отправке принимаете вы.»
+• Errors/status: «Заполните это поле.» «Введите действительный адрес электронной почты.» «Сократите текст до указанного лимита символов.» «Ссылка на черновик готова. Сайт ничего не отправил.» «Не удалось сохранить выбор языка, но он действует до конца посещения.»
+• Privacy: «На сайте нет аккаунтов, аналитики, cookie и трекеров. Только явно выбранный язык сохраняется в localStorage этого браузера. Данные формы не сохраняются и не передаются сайтом. Хостинг получает обычные сетевые запросы и может обрабатывать стандартные данные соединений по своим правилам. Почтовая программа получает черновик только после перехода по ссылке; письмо не отправляется, пока вы не нажмёте “Отправить”. Удалите данные сайта в браузере, чтобы стереть сохранённый язык.»
+Kazakh
+• Metadata: title «Аян Сәрсенов — Бэкенд-әзірлеу | ҚБТУ»; description «ҚБТУ үшінші курс студентінің
+бэкенд-әзірлеу, дерекқорлар және сенімді веб-қызметтер туралы портфолиосы».
+• Home: «Бэкенд-әзірлеуге бағытталған ҚБТУ студенті.» «Мен Қазақ-Британ техникалық университетінің үшінші курс студентімін. Серверлік қосымшалар жасаймын, API әзірлеймін және дерекқорлармен жұмыс істеп, оқу жобаларын сенімді бағдарламалық жасақтамаға айналдырамын.»
+• About: «Қазір Node.js, SQL және желі негіздерін тереңдетіп үйреніп жүрмін. Маған түсінікті API келісімдері, қателерді болжамды өңдеу және оқуға, қолдауға ыңғайлы код маңызды.»
+• Projects: «Тапсырмаларға арналған REST API — Тапсырмаларды ұйымдастыратын оқу жобасы: кіріс деректерін тексеру, реляциялық сақтау және құрылымдалған қате жауаптары. Node.js, PostgreSQL, Git.» «Кітапхана каталогі — Оқу каталогіне арналған деректер моделі және іздеу сұраулары; транзакциялар мен индекстерді тәжірибеде қолдану. SQL, PostgreSQL.»
+• Skills: «Node.js және JavaScript; SQL және PostgreSQL; REST API жобалау; Git; Docker, Linux және автоматтандырылған тестілеу негіздері.»
+• Contact: «Бэкенд тағылымдамасына, топтық оқу жобаларына және junior деңгейіндегі бірлескен жұмысқа ашықпын.»
+• Form labels: Атыңыз; Жауап жіберетін электрондық пошта; Тақырып; Хабарлама. Help: «Барлық өріс міндетті. Шектемелер: ат — 100, пошта — 254, тақырып — 150, хабарлама — 2000 таңба.»
+• Disclosure: «Бұл форма хабарламаны жібермейді және сақтамайды. Ол браузерде хат жобасының сілтемесін жасайды. Пошта бағдарламасы тек сілтемені басқанда ашылады, ал жіберу шешімін өзіңіз қабылдайсыз.»
+• Errors/status: «Бұл өрісті толтырыңыз.» «Жарамды электрондық пошта адресін енгізіңіз.» «Мәтінді көрсетілген таңба шектемесіне дейін қысқартыңыз.» «Хат жобасының сілтемесі дайын. Сайт ештеңе жіберген жоқ.» «Тіл таңдауы сақталмады, бірақ ол осы келу кезінде әрекет етеді.»
+ 03 — AI Workflow Evidence | Kuanysh Yessimkhan | 24B031025
+Page 12
+
+
+===== PAGE 13 =====
+
+SOFTWARE ENGINEERING — TSIS #01 06 DEC 2026
+• Privacy: «Сайтта аккаунттар, аналитика, cookie және трекерлер жоқ. Тек сіз нақты таңдаған тіл осы браузердің localStorage қоймасында сақталады. Форма деректерін сайт сақтамайды және жібермейді. Статикалық хостинг қалыпты желі сұрауларын алады және стандартты байланыс деректерін өз ережелері бойынша өңдеуі мүмкін. Пошта бағдарламасы хат жобасын тек сілтемені басқаннан кейін алады; сіз «Жіберу» түймесін баспайынша ештеңе жіберілмейді. Сақталған тілді өшіру үшін браузерден осы сайттың деректерін тазалаңыз.»
+6. Language, navigation, and persistence
+Use language codes en, ru, and kk. Initial selection order: validated saved preference, matching navigator.languages prefix, then English. Save only an explicit user selection under kbtu-portfolio:language:v1; catch localStorage access failures. Switching updates all visible copy, control labels, validation messages, <html lang>, document.title, and meta description without reloading or losing the current hash. Update aria-current="location" for the active anchor. Mobile menu closure must not unexpectedly move focus.
+7. Decisions and tradeoffs
+1. Data-driven JavaScript rendering versus duplicated static markup. Central content prevents translation drift and separates content from presentation. Tradeoff: meaningful body content requires JavaScript, so include a concise <noscript> notice and direct email link.
+2. Native controls and anchors versus custom widgets. Native select, button, inputs, and hashes reduce code and improve keyboard behavior. Tradeoff: less visual novelty and browser-dependent control appearance.
+3. Explicit localStorage preference versus remembering nothing. It preserves convenience without cookies or identifiers. Tradeoff: storage may be unavailable or cleared; language switching must still work in memory.
+4. A visible mailto draft versus a backend form. It satisfies static hosting and avoids collecting submissions. Tradeoff: visitors need a configured mail client, and successful delivery cannot be detected or promised.
+8. Accessibility, security, and error handling
+Use header/nav/main/section/footer, one h1, ordered headings, a skip link, semantic lists/articles, visible :focus-visible, AA color contrast, and meaningful landmarks. Honor prefers-reduced-motion: remove nonessential animation and use instant rather than smooth scrolling. Give form errors aria-describedby, aria-invalid, and a polite live summary; focus the first invalid field. Never announce email delivery as successful.
+Validate required fields, email syntax, and lengths client-side. Keep the recipient fixed in configuration; remove CR/LF from the subject and encode subject/body with encodeURIComponent. Limit lengths to reduce excessively long mailto URLs. Always provide the generated draft anchor as a fallback because browsers cannot reliably detect a missing mail client. Never store form values.
+Render translations and user-derived values with textContent; permit only safe, verified project-link protocols. Add a restrictive self-only CSP where compatible, no inline code, referrer policy no-referrer, and rel="noopener noreferrer" on any future external link. Handle missing content with a visible error and direct email option; handle storage failure non-blockingly. No network request is made by form validation or email-draft creation.
+ 03 — AI Workflow Evidence | Kuanysh Yessimkhan | 24B031025 Page 13
+
+
+===== PAGE 14 =====
+
+SOFTWARE ENGINEERING — TSIS #01 06 DEC 2026
+AI-03 — First usable implementation
+Prompt summary: This is the exact owner implementation prompt supplied to the main coding agent, including source-document references and privacy follow-ups.
+Output used: A complete static website source, documentation baseline, responsive styles and three-language behavior.
+Problems found deliberately left visible: At first-output archive time only JavaScript syntax was checked, not browser/accessibility/deployment correctness.
+Changes made: Actual test/debug/review work followed in AI-04 through AI-06; the original files were not retrospectively altered in this archive.
+Verification: Full source folder and ZIP below; SHA-256 manifest; subsequent tests record corrections independently.
+Exact initial prompt
+Yessimkhan Kuanysh, 24B031025 3 Year, CSS, гитхаб pxxxn4, tg @pxxxn4, linked in Kuanysh Yessimkhan, хобби - комп комплктующие, ИИ, автомобили, планы на карьеру стать backend разрабом, стек набиваю девопс / млопс / секопс / бекенд, остальную инфу можешь в моем cv прочитать [PDF 1] как сделаешь напиши что ты не смог сам сделать по проекту, и пошагово что мне надо делать
+Referenced attachments (not part of the literal user text):
+• /Users/pxn4/Downloads/Lesson #14 - Software Engineering - TSIS #01.pdf
+• /Users/pxn4/Downloads/Yessimkhan_Kuanysh_CV_RU (2).pdf Follow-up owner decisions supplied through the question tool:
+• Previous school: “Не публиковать школу”.
+• Public email: “Использовать Proton Mail (Recommended)”. • No phone number on the website.
+Complete implementation-output record
+ 03 — AI Workflow Evidence | Kuanysh Yessimkhan | 24B031025
+Page 14
+
+
+===== PAGE 15 =====
+
+SOFTWARE ENGINEERING — TSIS #01 06 DEC 2026
+Initial implementation output — first usable
+version
+Tool/session: OpenCode main coding agent, Kurumi by Blink.
+The first usable implementation was created in /Users/pxn4/tsis01-kuanysh-yessimkhan from the approved facts, the TSIS requirements, and the planning/design exchanges. The complete files at that point are preserved in this directory and in first-usable-output.zip; SHA-256 values are in first-usable-output-sha256.txt.
+Files in the first usable output:
+• index.html: semantic English baseline, header/navigation/footer, nine sections, education, experience, real projects, skills, interests, future plans, public links, local-only contact form and privacy statement.
+• 404.html: trilingual error page.
+• assets/css/styles.css: original responsive dark visual design, system fonts, mobile navigation, visible focus,
+touch targets and reduced-motion handling.
+• assets/js/content.js: complete English, Russian and Kazakh data, including metadata and validation messages.
+• assets/js/app.js: guarded language preference, localized rendering, section tracking, mobile menu, validation and encoded mailto: composition.
+• assets/img/favicon.svg: original KY monogram.
+• README.md, AGENTS.md: scope, commands, project map, constraints and acceptance rules.
+The implementation intentionally omitted the phone number and marked the previous school as intentionally unpublished. No accounts, analytics, cookies, external fonts, third-party runtime scripts or customer records were introduced. The contact form did not claim successful delivery: it prepared a draft in the visitor's email client and exposed a fallback link.
+At archival time, node --check assets/js/content.js and node --check assets/js/app.js both completed with exit status 0. Full browser, content-parity, accessibility and defect testing had not yet run; these were deliberately not marked as tested. Subsequent corrections and verified results belong to later exchanges and the report traceability table rather than being rewritten into this first snapshot.
+First-output SHA-256 manifest
+ 6130de96d5b1ccb062ba34703a27a17b0ac8735675d391af63a22f6b8f0ee092 ./404.html 62a2291c320a83596469747807b907a3ecaad1c0b04213eb2554011a9660f39a ./AGENTS.md baf8f013c3f2ce763b8bc7c591a29d2db06387133d79c8a527a8075df5832460 ./README.md e90c27d358b795f778cd74bd42090bdd45a9f05ee52acd470b7d83837a116304 ./assets/css/styles.css ff700d8d42c7612eac2db02c68f91bf12ef012d4284a85820ffc312a0effa8cf ./assets/img/favicon.svg 9910627568254dc9a362c157ee7e432ad0d452865468b26b781f378bbc6da21b ./assets/js/app.js 0594a7e64ba26f267368074699c399b07e1fe6594f125e5e02a8f623a081199d ./assets/js/content.js 5794461b6c8dcd01a3d3480bf0c62d84f3bb5a0d8a8a452e4b86d2abd98dcee6 ./index.html
+ 03 — AI Workflow Evidence | Kuanysh Yessimkhan | 24B031025 Page 15
+
+
+===== PAGE 16 =====
+
+SOFTWARE ENGINEERING — TSIS #01 06 DEC 2026
+AI-04 — Testing and traceability review
+Prompt summary: Inspect test and implementation files and identify missing or overstated assertions across translations, accessibility, responsive layouts, forms, links, security, privacy, performance and evidence boundaries.
+Output used: Concrete test gaps; stronger full-rendered translation/metadata and form/privacy oracles; accurate local/public distinction.
+Problems found: Empty/no-op assertion; English substring sampling; insufficient form boundaries and exact mailto verification; missing FR-06/fact coverage; only selected width/language combinations; incomplete graceful-failure and network checks; LCP could be zero; deployment/physical-user checks must remain separate. Changes made: Added/expanded the named content and browser tests, documented requirement revisions, checked all 12 viewport/language combinations, exact drafts and reserved characters, invalid no-launch behavior, storage/network/privacy metadata and nonzero LCP.
+Verification: tests/content.test.js, tests/site.spec.js, test-results/*.json, evidence logs. Exact prompt
+You are a subagent spawned by another session. Act as the testing-focused AI reviewer for KBTU TSIS #01. Do not edit project files. Read /Users/pxn4/tsis01-kuanysh-yessimkhan/tests/content.test.js, tests/site.spec.js, playwright.config.js, index.html, assets/js/app.js, and assets/js/content.js. Return a concise but substantive testing response (under 1,400 words) that I can quote verbatim. Evaluate whether the planned checks cover: all requirements and acceptance criteria; complete KK/RU/EN switching and metadata; semantic/keyboard/accessibility behavior; 320/375/768/1440 responsiveness; links; valid/invalid mailto forms and encoded special characters; graceful storage error; JavaScript-disabled baseline; no trackers/private phone; browser compatibility; local performance/asset budget; and honest separation of local versus deployed evidence. Identify concrete missing coverage or flawed assertions in priority order, including exact test IDs or file references where possible. Suggest additional executable tests, but distinguish automated checks from the required real second-person test and from InfinityFree/HTTPS checks. Do not claim tests passed or failed; a separate run is currently in progress. Do not invent a public URL, manual feedback or teacher approval. End with a short proposed requirements-to-test traceability summary.
+Complete AI response
+Testing review — coverage assessment, not an execution verdict
+The planned suite has a strong foundation: translation-shape checks (C-01–C-05), persistence and URL precedence (B-04/B-05), local Chromium/Firefox/WebKit projects, mailto interception, storage-failure simulation, no-JS coverage, axe scans, and explicit local performance/asset limits. However, it does not yet demonstrate every documented requirement or acceptance criterion. Several test names overstate what their assertions establish.
+Priority gaps and flawed assertions
+1. Requirements and tests are not fully synchronized.
+• docs/ai/exchange-01-response.md FR-01 specifies Kazakh as the default, while B-01 codifies an English baseline and app.js:43-44 falls back to English.
+• FR-10 specifies a 10–2,000-character message, while index.html:216, app.js:208-210, and B-12 implement 20 characters.
+• FR-08/US-05-AC-2 mentions no-JS language links, whereas B-17 verifies only the English baseline and index.html:50 explicitly says switching requires JavaScript.
+These need explicit approved requirement revisions or implementation/test changes; passing the current assertions would not resolve the documentary contradictions.
+2. Content acceptance is only sampled, with FR-06 effectively untested.
+C-06–C-08 check selected English strings; C-17 checks only that six learning entries exist. There is no substantive FR-06 assertion for WALLHACK/SkyPAD, its dates, consultancy-only wording, or absence of implementation claims. FR-03–FR-05 also lack systematic checks for all six topics, technologies, ERP modules, migration, Claude
+ 03 — AI Workflow Evidence | Kuanysh Yessimkhan | 24B031025 Page 16
+
+
+===== PAGE 17 =====
+
+SOFTWARE ENGINEERING — TSIS #01 06 DEC 2026
+Haiku, four staff, dates, hobbies, distinguished foundational skills, and career goal in every language. Add data-driven, fact-by-fact assertions against each locale and the rendered DOM, not substring checks limited to index.html.
+3. “Complete” language and metadata tests are not complete.
+• B-02 (tests/site.spec.js:60) contains await expect(page.locator("#contact-submit")); with no matcher; it asserts
+nothing, and that ID does not exist.
+• B-01–B-03 sample different metadata fields but never verify title, description, og:title, og:description,
+og:locale, and html.lang together for all three languages.
+• C-02 establishes key shape, not non-empty or correct rendered values. Dynamically used strings such as
+storage messages, draft subjects/bodies, and status text need behavioral coverage.
+Add one executable matrix that switches KK   RU   EN and asserts every [data-i18n], [data-i18n-aria], and [data-i18n-list] against portfolioContent, all pressed states, every metadata field, and localized form/navigation/status output. Test main-navigation activation in every language.
+4. Form tests do not fully prove invalid-input or encoding acceptance.
+• B-11/B-12 do not install interceptDraft; hidden fallback alone does not prove that no mailto activation occurred.
+• Consent-only rejection, empty email/message, whitespace-only input, minimum/maximum boundaries, and each field as the sole invalid field are missing.
+• B-13 checks only %26 plus decoded substrings, not the exact subject/body or encoded ?, #, =, %, +, quotes, line breaks, and Unicode. B-14 checks merely "subject="; there is no exact valid English draft.
+• Object.values(localStorage) does not verify the expected storage key, and B-16 does not monitor submission-time requests.
+Intercept invalid submissions and assert __draftHref === ""; build the complete expected mailto independently with encodeURIComponent for all three languages and verify parsed parameters plus raw reserved-character encoding. Assert exact local/session-storage contents, cookies, and absence of HTTP submission requests.
+5. Responsiveness and accessibility claims exceed the assertions.
+• B-08 assigns only one language per width rather than all 12 width/language combinations. expectNoOverflow
+detects horizontal bounds, not clipping, overlapping text/controls, or open-menu layouts.
+• B-09 measures only the language buttons, menu toggle, and hero actions—not opened navigation, contact links, form controls, checkbox, or footer links—and dimensions alone do not prove touch usability.
+• B-19 is a useful automated axe audit but covers only the default desktop state, not mobile/open-menu or invalid/valid-form states.
+• B-23 uses .click(), not keyboard activation. B-06 covers only the first few tab stops; no test demonstrates visible focus styling or aria-current section updates.
+Expand the matrix to 320/375/768/1440 × KK/RU/EN, include open menus and validation states, check overlaps/clipping and every interactive target, use Tab/Shift+Tab/Enter/Space/Escape throughout, and add focused-state style and current-section assertions. Automated axe cannot replace a screen-reader/visible-focus review.
+6. Links, privacy, and graceful failure need stronger oracles.
+B-15 verifies exact social destinations and opener isolation, not that external links resolve. C-18 is a static anchor regex; B-22 checks recovery hrefs without following them despite calling them “working.” Click every internal/recovery link and assert a unique target and resulting location; verify public external destinations separately after deployment.
+C-09/C-14 inspect limited HTML/content patterns, not all release files, CSS URLs, JavaScript-initiated connections, 404.html, or submission behavior. Add a release-tree scan for known private values/secrets and external dependencies. Extend B-18 to assert no pageerror and continued navigation/form operation with storage blocked. Extend B-20 with console-error and requestfailed listeners across all major interactions.
+7. Browser and performance evidence remain local and incomplete.
+playwright.config.js:28-31 provides valuable engine coverage, but Playwright Chromium/WebKit are not evidence for the latest two releases of branded Chrome, Safari, and Edge, and nothing here tests InfinityFree. Record actual browser versions and perform the deployed branded-browser matrix separately.
+ 03 — AI Workflow Evidence | Kuanysh Yessimkhan | 24B031025 Page 17
+
+
+===== PAGE 18 =====
+
+SOFTWARE ENGINEERING — TSIS #01 06 DEC 2026
+B-21 honestly labels its output local and unthrottled, but it does not satisfy FR/NFR-06’s mobile Lighthouse ≥90 requirement. Its lcp < 2500 assertion also allows a missing LCP observation represented by 0; require lcp > 0. Add a documented mobile-throttled Lighthouse run, retain its score/configuration, and distinguish source-byte B-24, transferred-byte B-21, and deployed-transfer evidence.
+Evidence boundaries
+The second-person activities in MANUAL_TEST.md must be performed by a real, uncoached tester; no automated test, screenshot, or AI review substitutes for that evidence. InfinityFree/HTTPS acceptance likewise requires a separately executed public regression after actual deployment: verified certificate, deep links/refresh, assets and 404 handling, UTF-8 metadata, every language/form path, and public screenshots. No deployment, mail delivery, manual feedback, or teacher approval should be inferred from this suite.
+Proposed requirements-to-test traceability summary
+ Requirement area
+Existing anchors
+Required completion
+FR-01/FR-09
+C-01–C-05, C-15, B-01–B-05
+Full rendered/dynamic language and metadata matrix; resolve default/no-JS requirement wording
+FR-02–FR-07
+C-06–C-11, C-17, B-01, B-03, B-15
+Fact-by-fact trilingual assertions, FR-06 coverage, public external-link verification
+FR-08, NFR-01–03
+C-12, C-18, B-06–B-10, B-17, B-19, B-23
+Full keyboard/visible-focus/current-section, all viewport-language/state combinations, manual accessibility review
+FR-10, NFR-04–05
+C-09–C-14, C-16, B-11–B-18, B-20
+Boundary/invalid no-launch matrix, exact mailto, submission privacy, release scan, deployed HTTPS
+NFR-06
+B-16, B-21, B-24
+Valid nonzero LCP evidence plus throttled mobile Lighthouse and hosted measurements
+NFR-07–08
+C-19/C-20, B-04/B-05, B-17, B-20, B-22
+Documentation review; versioned local matrix and real deployed browser/InfinityFree regression
+                   03 — AI Workflow Evidence | Kuanysh Yessimkhan | 24B031025 Page 18
+
+
+===== PAGE 19 =====
+
+SOFTWARE ENGINEERING — TSIS #01 06 DEC 2026
+AI-05 — Debugging and correction review
+Prompt summary: Given real first-run failures and the corrections already applied, classify product versus test-oracle versus environment defects and inspect for incorrect fixes/new risks.
+Output used: Independent analysis of keyboard/focus behavior, mid-animation contrast, noscript assertion, WebKit protocol setup and report boundaries.
+Problems found: See the exact response and defect log; a WebKit launch protocol exception is not itself proof of site incompatibility.
+Changes made: Accepted only corrections supported by code and reproducible tests. The obsolete local-server process was separately diagnosed after it returned empty responses, then replaced with a fresh managed server. A shell logging variable issue was a harness issue, not a functional test result.
+Verification: Exact test rerun output and version record. Exact prompt
+You are a subagent spawned by another session. Act as the debugging AI in a KBTU portfolio project. Do not edit files. Inspect /Users/pxn4/tsis01-kuanysh-yessimkhan/assets/js/app.js, assets/css/styles.css, tests/site.spec.js, tests/content.test.js, playwright.config.js, package.json, and (where relevant) docs/evidence/axe-en.json from the first run. Context from the actual first execution: C-01–C-20 content checks passed; B-06 failed because the test started on a #home fragment and first Tab did not focus the skip link; B-17 failed only due to asserting text on the raw noscript element while the rendered .noscript-note existed; B-23 failed because focus stayed on/was expected on a navigation link after the mobile menu hid it; B-19 axe reported low contrast values consistent with the hero's mid-animation opacity; B-21 local performance passed but should require LCP>0. Playwright 1.65.2 on this macOS 14 host also failed WebKit page setup with Page.overrideSetting: Unknown setting: PushAPIEnabled, which was an environment/protocol mismatch rather than a site exception. The main agent has now: added mobile target-section and skip-link focus handling; removed opacity from the entrance animation; corrected the no-JS assertion selector and test starting URL; switched mobile navigation to keyboard Enter and target focus; pinned Playwright to 1.56.1 with matching downloaded browser builds; added boundary/privacy/full-translation checks and LCP>0. A second run is executing, so do not claim its outcome. Return under 1,200 words: (1) classify each original failure as product defect, test-oracle defect or tool/environment defect, with rationale; (2) inspect the current corrections and identify any incorrect fix or new risk; (3) give precise additional debugging steps only where warranted; (4) explicitly distinguish an environment timeout from evidence of browser incompatibility in the website; (5) recommend what can and cannot be claimed in the report. Your response will be archived verbatim as the debugging AI exchange.
+Complete AI response Debugging assessment
+This assessment uses the current source and the preserved first-run axe evidence. No outcome is attributed to the second run currently executing.
+ 03 — AI Workflow Evidence | Kuanysh Yessimkhan | 24B031025 Page 19
+
+
+===== PAGE 20 =====
+
+SOFTWARE ENGINEERING — TSIS #01 06 DEC 2026
+1. Classification of the original findings
+  Check
+Classification
+Rationale
+B-06 skip link
+Test-oracle defect
+Starting at #home changes the browser’s sequential-focus starting position, so the test could not assume that the first Tab would reach the skip link. Removing the fragment for this test (site.spec.js:99) establishes the intended initial condition. It does not demonstrate that the original skip-link markup was broken.
+B-17 no JavaScript
+Test-oracle defect
+The raw <noscript> element was the wrong assertion target. Its rendered paragraph is .noscript-note. The corrected selector (site.spec.js:264) tests the user-visible fallback; the original product behavior was present.
+B-23 mobile-menu focus
+Product defect, subsequently tested with a better keyboard oracle
+Closing a menu while keyboard focus remains on a descendant that becomes display:none produces lost/invisible focus. That is a genuine keyboard usability problem. Enter, rather than pointer activation, is the appropriate test for a link’s keyboard behavior.
+B-19 axe contrast
+Mixed test-synchronization issue and product defect
+Many reported hero/system-card colors were dimmed versions of the declared colors, consistent with axe measuring during the entrance opacity animation. That made the audit timing-sensitive. However, the first-run evidence also contains two static .experience-index failures: #46564f against #0e1620, ratio 2.34:1, below the required 3:1 for that large text (axe-en.json:499–565). Those are not explained by the hero animation.
+B-21 local performance
+Test-oracle weakness, not an observed product failure
+With __lcp initialized to zero, an assertion checking only lcp < 2500 could pass when LCP was never observed. Adding lcp > 0 (site.spec.js:347) correctly closes that false-pass path.
+WebKit Page.override Setting: Unknown setting: PushAPIEnabled
+Tool/environment defect
+This is a Playwright client/browser protocol mismatch during page setup, not an exception emitted by the website. It must not be recorded as WebKit incompatibility in the portfolio.
+                 C-01–C-20 passed in the first execution and require no failure classification.
+2. Current corrections and remaining risks
+• Skip-link correction: The clean starting URL is correct. The new activation handler (app.js:160–165) and existing <main id="main-content" tabindex="-1"> provide deterministic post-activation focus. B-06 now also checks the subsequent Tab destination, which is meaningful.
+• No-JS correction: Correct and minimal.
+• Mobile navigation correction: The click handler covers both pointer activation and the browser-generated click from keyboard Enter. Closing first and then focusing the target in requestAnimationFrame (app.js:136–145) addresses the hidden-focus defect. Escape still returns focus to the toggle. The revised B-23 is a valid regression test.
+• Entrance animation: Removing opacity from enter is a reasonable stabilization/accessibility change, and reduced-motion behavior remains intact. It does not resolve the independent .experience-index contrast defect; styles.css:262 still uses var(--line-strong) with the same failing colors. Do not describe B-19’s product work as complete based only on the animation change.
+• Dependency pin: @playwright/test, playwright, and Playwright’s nested playwright-core are all 1.56.1, so the normal runner has a matching client/core pair. However, the lockfile also contains top-level playwright-core 1.65.2 as Axe’s automatically installed peer. Therefore, do not claim that the installation contains only one Playwright-core version. Additionally, resolved @axe-core/playwright 4.14.1 requires Node ≥22.12.0, while package.json advertises Node ≥20; this is a clean-install/reproducibility risk requiring alignment.
+The new boundary, privacy and translation tests are generally useful. B-26 proves binding against the same content source used by the application; it does not independently validate linguistic quality.
+3. Further debugging only where warranted
+1. After the active run finishes, isolate B-19’s remaining nodes. Re-run axe after finite entrance animations have completed, or under reduced motion, and confirm the .experience-index computed colors. Correct that text color to at least 3:1; do not suppress the contrast rule or discard those nodes as animation artifacts.
+ 03 — AI Workflow Evidence | Kuanysh Yessimkhan | 24B031025 Page 20
+
+
+===== PAGE 21 =====
+
+SOFTWARE ENGINEERING — TSIS #01 06 DEC 2026
+2. Verify the effective runner and browser revisions using npx playwright --version, Playwright’s executable paths, and recorded browser.version() values. Also resolve the Axe/Node engine mismatch before relying on a clean npm ci.
+3. If WebKit still fails after version alignment, run only B-01 serially with tracing. Test about:blank before the homepage: failure on blank-page setup indicts the harness; a homepage-only failure warrants collecting pageerror, failed requests and a minimal reproduction. Do not respond merely by increasing timeouts.
+4. Timeout versus website incompatibility
+An environment timeout is expiry during server startup, browser launch, protocol connection, page creation, or an overloaded/aggregate test deadline. It is not, by itself, evidence that the website is incompatible with that browser. The phase, stack and trace must identify where time expired.
+Website incompatibility requires reproducible site-controlled misbehavior in a supported, matching browser environment—ideally with a browser/page exception, incorrect rendering or interaction, or manual confirmation. Neither a generic TimeoutError nor Page.overrideSetting satisfies that standard.
+5. Defensible report claims
+Once supported by completed results, the report may claim:
+• the specifically listed content checks passed;
+• selected behaviors passed in the recorded Playwright-managed Chromium/Firefox/WebKit versions;
+• axe reported no violations for the exact tested Chromium states and selected WCAG tags, if that is the final observed result;
+• local, unthrottled transfer/DOM/LCP/CLS measurements met the stated thresholds, with LCP explicitly observed;
+• valid input and consent construct the expected encoded mailto: without HTTP submission.
+It must not claim full WCAG conformance, manual screen-reader accessibility, correctness of human translation, Safari/real-device coverage, universal browser compatibility, hosted or field Core Web Vitals, email client opening/delivery, or successful public HTTPS deployment. Mail delivery, deployment evidence, teacher checkpoints and independent manual testing remain unproven unless separately evidenced. The second run’s pass/fail status must remain unstated until its results are inspected.
+ 03 — AI Workflow Evidence | Kuanysh Yessimkhan | 24B031025 Page 21
+
+
+===== PAGE 22 =====
+
+SOFTWARE ENGINEERING — TSIS #01 06 DEC 2026
+AI-06 — Final agentic code review
+Prompt summary: Review the completed release against requirements, security, accessibility and maintainability; distinguish verified defects from optional preferences; provide actionable findings and evaluate accepted/corrected/rejected suggestions without inventing runtime evidence.
+Output used: One High privacy finding, nested-route and localization gaps, verification-integrity and clean-install issues were inspected and corrected; CSP framing-header overstatement and unnecessary backend complexity were not introduced.
+Problems found: Native no-JS form GET could serialize values; nested 404 URLs broke relative resources; two visible labels lacked translations; reusable server/result persistence and clean-directory setup needed hardening. Changes made: Form is hidden with disabled named controls until successful initialization; locale failure is safe; 404 paths are root-relative with a nested-response regression; labels are localized; test server is always managed; run-specific JSON is archived; content tests create their output directory; 404 language-of-parts was added.
+Verification: Full new content/browser run with archived machine-readable JSON; public/manual/teacher evidence remains pending.
+Exact prompt
+You are a subagent spawned by another session. Perform the final agentic code review for KBTU TSIS #01. Do not edit files. Read at minimum /Users/pxn4/tsis01-kuanysh-yessimkhan/index.html, 404.html, assets/js/app.js, assets/js/content.js, assets/css/styles.css, README.md, AGENTS.md, tests/content.test.js, tests/site.spec.js, playwright.config.js, docs/01_Report.source.md, docs/03_AI_Evidence.source.md, 04_Demo.txt, and DEPLOYMENT.md. Review requirements coverage, truthfulness/privacy, security, accessibility and maintainability. Responsive release: pure static files, all KK/RU/EN data, no authentication, no trackers, localStorage language only, CSP/referrer policy, mailto form after local validation/consent. Owner deliberately excludes previous-school name and phone; previous-school omission is marked as a strict-brief deviation requiring teacher acceptance. Actual evidence boundary: initial content 25/25 passed; full second run was 71 passed/8 failed/8 deliberately skipped; subsequent focused run after fixes for flexible experience headings, static experience-index contrast, overlength test injection and WebKit link keyboard behavior had 10 passed/2 deliberately skipped. A complete final regression is still to be run, so do not claim it passes. WebKit is a Playwright-managed OS-specific build, not latest Safari proof; public InfinityFree/HTTPS, real second-person test, teacher checkpoints and Git push remain pending. Provide under 1,700 words: (1) prioritize only concrete findings as Critical/High/Medium/Low, with file/function references and practical correction; explicitly say if there are no Critical/High issues; (2) evaluate whether previous accepted design choices—progressive English no-JS baseline, localStorage guard, textContent rendering, fixed encoded mailto and fallback, CSP/no external runtime, target focus—are sound without overstating them; (3) propose at least three suggestions that can be accepted, one that should be corrected, and one optional suggestion that may reasonably be rejected for scope/complexity, with reasons; (4) list residual limitations that must remain in the report; (5) identify any report statement not supported by current evidence. Focus on real issues, not stylistic churn or adding unnecessary packages. Your full response will be archived as AI-06.
+Complete AI response
+AI-06 — Final agentic review
+Basis: source inspection and existing evidence only; no files changed and no new regression run. The evidence boundary remains: initial content 25/25 passed; full second browser run 71 passed/8 failed/8 deliberately skipped; focused post-fix run 10 passed/2 deliberately skipped. A complete post-fix regression has not yet occurred.
+1. Prioritized findings Critical: none. High: one.
+ 03 — AI Workflow Evidence | Kuanysh Yessimkhan | 24B031025 Page 22
+
+
+===== PAGE 23 =====
+
+SOFTWARE ENGINEERING — TSIS #01 06 DEC 2026
+High — No-JavaScript submission can disclose form contents to the server
+index.html:212–220 defines a form without action or method, with named fields and novalidate. The protective preventDefault() exists only in app.js’s submit handler (276–306). With JavaScript disabled, native submission therefore defaults to a same-origin GET, placing name, email and message in the URL/query, browser history and potentially host access logs. This contradicts the unqualified claims that the form does not send to a server and input stays in the browser (index.html:204, 230–232; report §2.2).
+Correction: render the form disabled or hidden in the baseline and enable it only after JavaScript and locale content are initialized. Keep the direct email link prominent. Also move the missing-portfolioContent guard (app.js:309–312) before wiring interaction: currently a missing locale script leaves a form that eventually throws at translate(...).replace(...). Extend B-17 to prove that no-JS activation cannot issue a data-bearing request.
+Medium — Nested invalid URLs break the custom 404’s assets and recovery links
+404.html:10–11, 20, 25, 30 uses relative asset and homepage paths. When a host serves this document as the error response for /missing/nested/path, those resolve beneath /missing/nested/, not the site root. B-22 visits only /404.html, so it does not exercise actual ErrorDocument behavior.
+Correction: for the required root-hosted deployment, use /assets/... and /index.html?lang=...#home. Test a genuinely nonexistent nested URL locally with a suitable static handler and again on InfinityFree.
+Medium — Verification artifacts are not reliably tied to the current source
+playwright.config.js:36 sets reuseExistingServer: true, permitting an old or unrelated process on port 4173 to supply the tested files; this risk has already materialized during debugging. In addition, the focused run overwrote test-results/playwright-results.json, so the full second-run machine-readable result is no longer present. test-results/content-results.json is currently absent, and B-25 screenshots were not refreshed by the focused run.
+Correction: use a fresh managed server for recorded verification, preserve timestamped/run-specific JSON, and generate the report only after a complete final content/browser run. Never merge focused passes into a claimed full-suite pass.
+Medium — “All essential copy” is not yet fully localized
+index.html:213 leaves “LOCAL ONLY” in English in every locale; index.html:166 similarly leaves “API integration” untranslated. B-26 checks only elements carrying translation hooks, so its title/report wording about every rendered translation does not establish complete visible localization.
+Correction: add locale keys and hooks for these strings. Retain genuine brand/protocol names unchanged intentionally; human linguistic review remains necessary.
+Low — Standalone content checks are not clean-directory safe
+tests/content.test.js:160 writes into test-results/ without creating it. Thus documented npm run test:content can fail after a clean checkout if Playwright has not already created that directory.
+Correction: create the directory recursively before writing results. Low — The 404 heading lacks language-of-parts markup
+404.html:16 places English, Russian and Kazakh in one <h1 lang="en"> inheritance context. The language-specific sections below are correct, but the heading can be mispronounced by assistive technology.
+Correction: mark the Russian and Kazakh fragments with lang="ru" and lang="kk", or simplify the H1 to one language.
+2. Assessment of previously accepted design choices
+• Progressive English no-JS baseline: architecturally sound and avoids three drifting documents. It preserves substantive reading and direct contact. It is not yet a safe complete fallback because of the native form submission above and inoperative JS-dependent controls.
+• Guarded, allowlisted localStorage: sound. Both reads and writes are guarded, selection continues in memory, and failures are announced. B-18 supports only the injected local failure scenario, not every browser policy or public-host condition.
+ 03 — AI Workflow Evidence | Kuanysh Yessimkhan | 24B031025 Page 23
+
+
+===== PAGE 24 =====
+
+SOFTWARE ENGINEERING — TSIS #01 06 DEC 2026
+• textContent/safe DOM rendering: sound for avoiding HTML interpretation of locale strings and list items. It does not establish factual accuracy, linguistic quality, or safety if future code changes to HTML insertion.
+• Fixed recipient, percent-encoded mailto and visible fallback: a sound static privacy trade-off. Consent, validation, fixed recipient and “ready—not sent” wording are appropriate. Tests intercept draft activation; they do not prove mail-client opening, long-URL handling, delivery or receipt.
+• Meta CSP/no external runtime: sound dependency minimization and useful resource restriction. The local request tests support the current source only. Meta CSP is not equivalent to response headers, cannot supply every directive such as frame-ancestors, and does not establish what InfinityFree may inject publicly.
+• Explicit target focus: sound. Focusing the section after closing the mobile menu prevents hidden focus; Escape restores the toggle, and the skip-link target is programmatically focusable. Focused WebKit success is useful but is not latest-Safari or screen-reader proof.
+3. Proposed suggestion dispositions
+These are recommendations, not claims that corrections have already been applied. Accept:
+1. Gate form availability on successful initialization and add the no-JS no-request regression. This fixes a concrete privacy violation without changing the static architecture.
+2. Make 404 paths root-relative and test an actual nested missing route. This closes a demonstrated recovery-coverage gap.
+3. Localize the remaining visible strings through content.js; no dependency is needed.
+4. Require a fresh test server, preserve run-specific results, then execute and archive the complete final
+regression.
+Correct before accepting:
+• If strengthening CSP against framing is suggested, do not merely add frame-ancestors to the meta element: that directive must be delivered as an HTTP response header. Add it only if the host supports headers; otherwise record the limitation rather than claiming clickjacking protection.
+Reasonable optional rejection:
+• Replacing mailto with a server/form SaaS, CMS, authentication, or framework-based contact stack may reasonably be rejected for this release. It adds credentials, spam/abuse concerns and operational complexity contrary to the static/privacy scope. A future separate project could justify it.
+4. Residual limitations that must remain reported
+• No complete final post-fix regression yet; preserve the exact historical counts and focused-run scope.
+• Public InfinityFree availability, HTTPS certificate, response headers, host-injected resources/cookies, real 404
+behavior, UTF-8 rendering and public performance remain unverified.
+• Playwright WebKit is an OS-specific managed build with a frozen-build warning—not latest Safari, physical-device, or universal browser evidence. Current public Chrome/Firefox/Safari/Edge checks remain pending.
+• Axe is bounded automated coverage, not WCAG conformance. Independent second-person testing, manual keyboard/mobile and screen-reader judgment remain pending.
+• Translation parity is not human validation of Kazakh/Russian quality.
+• Mailto construction is not client opening or email delivery; configured-client and potentially long-draft
+limitations remain.
+• Previous-school omission remains a strict-brief deviation requiring explicit teacher acceptance; all teacher checkpoints remain pending.
+• Meaningful Git history, final commit/tag/archive and owner reconfirmation of public employer/metric disclosure remain pending.
+ 03 — AI Workflow Evidence | Kuanysh Yessimkhan | 24B031025
+Page 24
+
+
+===== PAGE 25 =====
+
+SOFTWARE ENGINEERING — TSIS #01 06 DEC 2026
+5. Statements not currently supported
+• docs/01_Report.source.md:10 (“VERIFIED LOCAL RELEASE CANDIDATE”) should be qualified as focused fixes
+verified; full final regression pending.
+• Report §6.1 and 04_Demo.txt:14 reference result files that are not all currently present; the existing Playwright
+JSON represents only the focused run.
+• docs/03_AI_Evidence.source.md:9, AI-06 verification wording and main report §T7 presently describe six complete preserved exchanges/final regression evidence prospectively. AI-06 prompt/response still need archival, PDFs are not currently present, and no final regression exists.
+• AI-06’s “findings applied selectively” must remain future-facing until the corresponding defect/evaluation records and executable evidence actually exist.
+• “All essential copy ... [has] three locale values” (report §T5) is currently contradicted by the static strings identified above.
+ 03 — AI Workflow Evidence | Kuanysh Yessimkhan | 24B031025
+Page 25
+
+
+===== PAGE 26 =====
+
+SOFTWARE ENGINEERING — TSIS #01 06 DEC 2026
+Evaluation of agentic suggestions
+The following record distinguishes acceptance from verification. “Accepted” means the recommendation was actually applied; “corrected” means a useful idea was changed to fit requirements or evidence; “rejected” means it was deliberately not applied, with a reason. Each entry points to source or executable checks rather than claiming that AI review proves correctness.
+Accepted and implemented
+ Chronology note: the full 79-pass regression completed after AI-04/AI-05 corrections. AI-06 then inspected that code without a new run of its own; its findings led to a further security/localization/recovery revision and a new archived full regression described in this evaluation. Historical counts in each AI response are preserved as they were known to that reviewer, not edited retrospectively.
+  ID
+Suggestion and source
+Reason and actual implementation evidence
+A-01
+Separate practical versus foundational claims (AI-01)
+Prevents inflated abilities. Dedicated skill sections, learning disclaimer and C-22/C-25 checks implement it.
+A-02
+Guard localStorage and preserve language in memory on failure (AI-02)
+Storage can be disabled. storedLanguage/applyLanguage catches failures; B-18 forces SecurityError and verifies language, navigation and no exception.
+A-03
+Never claim a static mail draft is delivered; provide fallback (AI-01/AI-02)
+Consent text, ready status, direct address and draft anchor explicitly distinguish composition from sending. B-13/B-14/B-28/B-29 verify exact local behavior; delivery remains untested/unclaimed.
+A-04
+Safe DOM rendering and isolated external links (AI-02)
+All translations and list values use textContent/attributes; new-tab links use noopener noreferrer; CSP/no-referrer and fixed recipient constrain behavior. C-10/C-13/B-13/B-15/B-16/B-20 provide verification.
+A-05
+Strengthen sampled tests and state combinations (AI-04)
+Added full rendered-locale/metadata matrix, 12 viewport/language combinations, exact RFC-style percent encoding, max/min/whitespace/consent cases, no-launch/no-request checks, mobile/error axe states and release-tree private/secret scan.
+A-06
+Treat Playwright protocol failure as environment issue (AI-05)
+Pinned matching runner/browser builds instead of hiding WebKit or calling the site incompatible. Recorded engine versions and kept real Safari caveat.
+A-07
+Keep nonzero performance observation and distinguish source versus transferred bytes (AI-04/AI-05)
+B-21 requires LCP >0 and <2500 plus CLS<0.1; B-24 is a separate source-byte check. Evidence JSON says local/unthrottled and not hosted Lighthouse.
+A-08
+Align dependency engine contract (AI-05)
+Node requirement raised to the version required by current axe dependency; test docs changed consistently.
+                      03 — AI Workflow Evidence | Kuanysh Yessimkhan | 24B031025 Page 26
+
+
+===== PAGE 27 =====
+
+SOFTWARE ENGINEERING — TSIS #01 06 DEC 2026
+Corrected rather than copied
+  ID
+Original suggestion
+Correction, reason and evidence
+C-01
+AI-02 tended toward JavaScript-rendered meaningful content plus only a noscript note
+Retained the central locale controller but kept full semantic English HTML, headings, projects and direct contacts. This supplies better graceful failure than the draft; B-17 explicitly verifies it. Only language switching/form behavior requires JS.
+C-02
+AI-01 set a 10-character message minimum while the implemented UX/copy used 20
+Corrected the requirement baseline to the deliberate 20–2000 contract instead of loosening validation to make tests pass. Added B-27/B-29 and all locale error strings. Native maxlength alone is not the sole defense; application max checks exist.
+C-03
+AI-02 included another identity, example email and invented task/library projects
+This was not a usable personal fact or harmless placeholder. All such identity/content was rejected and replaced with owner/CV-verified Astral, WALLHACK, skill, hobby and career facts. No Ayan/dummy identity remains in public source.
+C-04
+Mobile navigation originally only closed the menu
+Preserved the simple native-link design but corrected focus movement to the target section, because hiding the currently focused link loses keyboard context. B-23 uses Enter and target-focus assertions.
+C-05
+Animation-only contrast response was insufficient (AI-05 warning)
+In addition to removing opacity transitions, corrected the separate static experience-index color. The final focused axe run covers all locales and interactive/error states instead of only the hero.
+               Rejected or consciously deferred
+ ID
+Suggestion
+Why rejected/deferred without violating the brief
+R-01
+Force Kazakh as every visitor's default (AI-01 draft)
+Rejected the forced-default mechanism while retaining full Kazakh equivalence. Explicit URL/user choice then browser preference then English is less presumptive. HTML lang/metadata remain correct; B-01–B-05 verify it.
+R-02
+Replace three visible language buttons with a native select merely for consistency
+Rejected for this small fixed set: buttons give one visible touch/keyboard interaction with aria-pressed; no custom listbox is introduced. B-06/B-26 and target tests support usability.
+R-03
+Add server-side form handling, accounts or a database to appear more “backend”
+Rejected as unnecessary scope and risk. The brief is a personal static website, not a cosmetic backend demo. A truthful mailto flow avoids submissions, secrets and superficial authentication. Its mail-client limitation is explicit.
+R-04
+Call Playwright WebKit evidence “latest Safari compatibility” or claim full WCAG/translation quality
+Rejected as overstated evidence. Report retains frozen-OS browser warning, real-browser/physical-device checks and native-speaker/manual review as pending. Automated binding does not prove linguistic quality.
+              Response agentic review AI-06 is included after this base evaluation. Any subsequent accepted/corrected/rejected item from AI-06 was appended only after inspection and verification; no finding was treated as self-proving merely because an agent produced it.
+ 03 — AI Workflow Evidence | Kuanysh Yessimkhan | 24B031025 Page 27
+
+
+===== PAGE 28 =====
+
+SOFTWARE ENGINEERING — TSIS #01 06 DEC 2026
+Final AI-06 dispositions after its initial historical review
+  ID
+Disposition
+Applied result and verification
+A-09 High
+Accepted: eliminate no-JS native form disclosure
+Added baseline hidden form plus disabled name/email/message/consent/submit; safe early content-failure return. B-17 forces native submit with inserted values and observes empty FormData/no leak in URLs; B-30 aborts locale data while English reading/navigation/direct contact continue. Final full matrix passes.
+A-10
+Accepted: root-relative robust 404
+/assets/... and /index.html?lang=... now work when the 404 document is served from a nested missing URL. B-22 checks a real 404 response, computed CSS and activated root recovery. Public host 404 remains separately pending.
+A-11
+Accepted: localize remaining visible operational labels
+LOCAL ONLY and API-integration text now resolve through the same locale objects; B-26 covers every hooked rendered string/list/ARIA label and metadata value in all three languages.
+A-12
+Accepted: enforce evidence integrity and clean output setup
+Fresh managed test server is mandatory, run-specific JSON is archived separately, and the document builder rejects fewer than 30 B scenarios. Content tests create the output directory recursively. Full final run contains 82 PASS/0 FAIL/8 intentional skips.
+C-06
+Corrected: clickjacking directive proposal
+No frame-ancestors was added to meta CSP, because it must be an HTTP response header. The report does not claim that protection; host-header inspection remains a deployment limitation.
+R-05
+Rejected for this release: framework/SaaS/CMS/contact backend complexity
+No credentials, spam surface or server collection were added merely to appear sophisticated. Static encoded mailto remains the scoped trade-off, with configured-client/long-URL/delivery limitations intact.
+D-18
+Corrected after final-review regression: deterministic fragment activation and navigation wait
+Shared focus/history handler fixed skip/mobile interaction timing; test waits a real next navigation instead of the already loaded old state. Focused 9/9 and full final 82/82 executed checks pass.
+                   No Critical issue was reported by AI-06. Its one High issue (native form disclosure) and all listed Medium/Low implementation findings were addressed and re-run. No AI review is used to claim human translation perfection, full WCAG compliance, latest branded Safari/device coverage, real HTTPS behavior or mail delivery.
+AI-use boundary
+The AI assisted with planning, design, code, translation structure, debugging and review, but it cannot establish real teacher approval, an external person's observations, certificate validity, public website availability or actual email delivery. Those observations require separate evidence. Kuanysh remains responsible for reviewing facts, translations, source code, submissions and deployment. No telephone number, password, private customer record or hosting credential is included in these exchanges.
+ 03 — AI Workflow Evidence | Kuanysh Yessimkhan | 24B031025 Page 28
+

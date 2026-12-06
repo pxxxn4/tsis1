@@ -1,7 +1,7 @@
 {
   "configuration": "Local HTTP, Playwright Chromium, 1440x1000, no CPU/network throttle; not a hosted Lighthouse result",
-  "bytes": 113774,
-  "domContentLoaded": 26.299999982118607,
-  "lcp": 56,
+  "bytes": 114805,
+  "domContentLoaded": 27,
+  "lcp": 60,
   "cls": 0
 }

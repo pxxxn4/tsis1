@@ -58,7 +58,7 @@
         privateSource: "PRIVATE SOURCE", inProduction: "IN PRODUCTION", migrationTag: "DATA MIGRATION", thisSiteTag: "ENGINEERING CASE STUDY",
         erpText: "A unified internal system replacing fragmented operational workflows. I contributed to backend models, transactional inventory/finance logic and document handling within a two-person team.", erpResult: "Used in real sales, procurement, assembly and financial processes.",
         botTitle: "Customer & staff Telegram bots", botText: "Bots connect users to current business data through APIs. An LLM-assisted product question flow uses Claude Haiku while staff workflows support daily operations.", botResult: "200+ clients and four staff users since January 2026.",
-        migrationTitle: "Excel → PostgreSQL → API", migrationText: "Migrated operational data from spreadsheets into PostgreSQL and connected Telegram-based processes to the shared database through APIs instead of reading tables manually.", migrationResult: "One consistent data path for operational processes.",
+        migrationTechnology: "API integration", migrationTitle: "Excel → PostgreSQL → API", migrationText: "Migrated operational data from spreadsheets into PostgreSQL and connected Telegram-based processes to the shared database through APIs instead of reading tables manually.", migrationResult: "One consistent data path for operational processes.",
         siteTitle: "This trilingual portfolio", siteText: "A dependency-free static site engineered through requirements, UML, implementation, multilingual content, traceable automated tests, review and launch documentation.", siteResult: "Designed for accessibility, privacy and straightforward static hosting."
       },
       skills: {
@@ -79,7 +79,7 @@
       },
       contact: {
         title: "Start a conversation", lead: "Interested in backend engineering, systems, infrastructure or a thoughtful technical conversation?",
-        text: "Write through the form or use a direct link. The form only prepares a message in your own email application — it does not send anything to a server.", formTitle: "COMPOSE AN EMAIL",
+        text: "Write through the form or use a direct link. The form only prepares a message in your own email application — it does not send anything to a server.", formTitle: "COMPOSE AN EMAIL", localOnly: "LOCAL ONLY",
         nameLabel: "Your name", emailLabel: "Your email for a reply", messageLabel: "Message", messageHint: "20–2000 characters. Do not include passwords or sensitive data.",
         consentLabel: "I understand that my email application will open and that no message is sent by this website.", submit: "Open email application", fallback: "If nothing opened, use this prepared email link.",
         ready: "Your draft is ready. Your email application should open; this website has not sent or stored the message.",
@@ -153,7 +153,7 @@
         privateSource: "ЗАКРЫТЫЙ КОД", inProduction: "В PRODUCTION", migrationTag: "МИГРАЦИЯ ДАННЫХ", thisSiteTag: "ИНЖЕНЕРНЫЙ КЕЙС",
         erpText: "Единая внутренняя система, заменившая разрозненные рабочие процессы. В команде из двух человек я участвовал в создании backend-моделей, транзакционной логики склада и финансов, а также документооборота.", erpResult: "Используется в реальных продажах, закупках, сборке и финансовых процессах.",
         botTitle: "Telegram-боты для клиентов и сотрудников", botText: "Боты связывают пользователей с актуальными бизнес-данными через API. Сценарий вопросов о товарах использует Claude Haiku, а сотрудники применяют бота в ежедневных операциях.", botResult: "Более 200 клиентов и четыре сотрудника с января 2026 года.",
-        migrationTitle: "Excel → PostgreSQL → API", migrationText: "Перенёс рабочие данные из таблиц в PostgreSQL и подключил процессы в Telegram к общей базе через API вместо ручного чтения таблиц.", migrationResult: "Единый согласованный путь данных для рабочих процессов.",
+        migrationTechnology: "Интеграция API", migrationTitle: "Excel → PostgreSQL → API", migrationText: "Перенёс рабочие данные из таблиц в PostgreSQL и подключил процессы в Telegram к общей базе через API вместо ручного чтения таблиц.", migrationResult: "Единый согласованный путь данных для рабочих процессов.",
         siteTitle: "Это трёхъязычное портфолио", siteText: "Статический сайт без runtime-зависимостей: требования, UML, разработка, многоязычный контент, трассируемые автоматические тесты, ревью и документация запуска.", siteResult: "Доступность, приватность и простое размещение на статическом хостинге."
       },
       skills: {
@@ -174,7 +174,7 @@
       },
       contact: {
         title: "Давайте обсудим", lead: "Интересует backend-разработка, системы, инфраструктура или содержательный технический разговор?",
-        text: "Напишите через форму или используйте прямую ссылку. Форма только подготавливает письмо в вашем почтовом приложении — она ничего не отправляет на сервер.", formTitle: "СОЗДАТЬ ПИСЬМО",
+        text: "Напишите через форму или используйте прямую ссылку. Форма только подготавливает письмо в вашем почтовом приложении — она ничего не отправляет на сервер.", formTitle: "СОЗДАТЬ ПИСЬМО", localOnly: "ТОЛЬКО ЛОКАЛЬНО",
         nameLabel: "Ваше имя", emailLabel: "Ваша почта для ответа", messageLabel: "Сообщение", messageHint: "20–2000 символов. Не указывайте пароли или конфиденциальные данные.",
         consentLabel: "Я понимаю, что откроется моё почтовое приложение, а сайт не отправляет сообщение.", submit: "Открыть почтовое приложение", fallback: "Если приложение не открылось, используйте подготовленную ссылку на письмо.",
         ready: "Черновик готов. Должно открыться почтовое приложение; сайт не отправил и не сохранил сообщение.",
@@ -248,7 +248,7 @@
         privateSource: "ЖАБЫҚ КОД", inProduction: "PRODUCTION ОРТАСЫНДА", migrationTag: "ДЕРЕКТЕРДІ КӨШІРУ", thisSiteTag: "ИНЖЕНЕРИЯЛЫҚ КЕЙС",
         erpText: "Бөлшектенген жұмыс процестерін ауыстырған бірыңғай ішкі жүйе. Екі адамдық командада бэкенд-модельдерін, қойма мен қаржының транзакциялық логикасын және құжат айналымын әзірлеуге қатыстым.", erpResult: "Нақты сату, сатып алу, жинау және қаржы процестерінде қолданылады.",
         botTitle: "Клиенттер мен қызметкерлерге арналған Telegram-боттар", botText: "Боттар пайдаланушыларды API арқылы өзекті бизнес-деректермен байланыстырады. Тауар туралы сұрақтар сценарийінде Claude Haiku қолданылады, ал қызметкерлер ботты күнделікті операцияларда пайдаланады.", botResult: "2026 жылдың қаңтарынан бері 200+ клиент және төрт қызметкер.",
-        migrationTitle: "Excel → PostgreSQL → API", migrationText: "Жұмыс деректерін кестелерден PostgreSQL-ге көшіріп, Telegram процестерін кестелерді қолмен оқудың орнына API арқылы ортақ дерекқорға қостым.", migrationResult: "Жұмыс процестеріне арналған деректердің бірыңғай сәйкес жолы.",
+        migrationTechnology: "API интеграциясы", migrationTitle: "Excel → PostgreSQL → API", migrationText: "Жұмыс деректерін кестелерден PostgreSQL-ге көшіріп, Telegram процестерін кестелерді қолмен оқудың орнына API арқылы ортақ дерекқорға қостым.", migrationResult: "Жұмыс процестеріне арналған деректердің бірыңғай сәйкес жолы.",
         siteTitle: "Осы үш тілдегі портфолио", siteText: "Runtime тәуелділіктерсіз статикалық сайт: талаптар, UML, әзірлеу, көп тілді мазмұн, дәлелді автоматтандырылған тесттер, шолу және іске қосу құжаттамасы.", siteResult: "Қолжетімділікке, құпиялылыққа және статикалық хостингте оңай орналасуға арналған."
       },
       skills: {
@@ -269,7 +269,7 @@
       },
       contact: {
         title: "Сөйлесейік", lead: "Бэкенд-әзірлеу, жүйелер, инфрақұрылым немесе мазмұнды техникалық әңгіме қызықтыра ма?",
-        text: "Форма арқылы жазыңыз немесе тікелей сілтемені пайдаланыңыз. Форма хатты тек сіздің пошта бағдарламаңызда дайындайды — серверге ештеңе жібермейді.", formTitle: "ХАТ ДАЙЫНДАУ",
+        text: "Форма арқылы жазыңыз немесе тікелей сілтемені пайдаланыңыз. Форма хатты тек сіздің пошта бағдарламаңызда дайындайды — серверге ештеңе жібермейді.", formTitle: "ХАТ ДАЙЫНДАУ", localOnly: "ТЕК ЖЕРГІЛІКТІ",
         nameLabel: "Атыңыз", emailLabel: "Жауап алатын поштаңыз", messageLabel: "Хабарлама", messageHint: "20–2000 таңба. Құпиясөздерді немесе құпия деректерді жазбаңыз.",
         consentLabel: "Пошта бағдарламам ашылатынын және сайт хабарлама жібермейтінін түсінемін.", submit: "Пошта бағдарламасын ашу", fallback: "Бағдарлама ашылмаса, дайындалған хат сілтемесін пайдаланыңыз.",
         ready: "Хат жобасы дайын. Пошта бағдарламасы ашылуы керек; сайт хабарламаны жіберген де, сақтаған да жоқ.",

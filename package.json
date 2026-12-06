@@ -7,6 +7,7 @@
   "scripts": {
     "serve": "python3 -m http.server 4173",
     "test": "playwright test",
+    "verify": "npm test && npm run test:content",
     "test:chromium": "playwright test --project=chromium",
     "test:update": "playwright test --update-snapshots",
     "test:content": "node tests/content.test.js",

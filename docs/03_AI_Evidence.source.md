@@ -15,7 +15,7 @@ This document preserves six meaningful AI exchanges and evaluates how their outp
 | AI-01 Requirements & Agile plan | Scope, risks, requirements, stories, backlog, trace strategy | `docs/01_Report.source.md`; C/B tests; corrected rather than copied default and no-JS assumptions |
 | AI-02 Architecture & multilingual design | Components, Mermaid, accessibility, storage/mailto design | Current source and diagrams; factual placeholder content rejected; progressive English baseline added |
 | AI-03 First usable implementation | Complete initial source files | `docs/ai/first-usable-output.zip`; SHA-256 manifest; later results kept separate |
-| AI-04 Independent testing review | Find weak oracles and missing coverage | Expanded C-21–C-25 and B-26–B-29 plus stronger B-06/B-08/B-18–B-22/B-27–B-29 |
+| AI-04 Independent testing review | Find weak oracles and missing coverage | Expanded C-21–C-25 and B-26–B-30 plus stronger B-06/B-08/B-17–B-22/B-27–B-30 |
 | AI-05 Debugging review | Classify defects and validate corrections | Current app/CSS/tests/config; local run and exact environment diagnosis |
 | AI-06 Final agentic review | Requirements, security, accessibility and maintainability findings | Exact findings, verified corrections and final regression evidence |
 
@@ -116,10 +116,10 @@ External status is explicit throughout: no public HTTPS URL, teacher approval, s
 # AI-06 — Final agentic code review
 
 **Prompt summary:** Review the completed release against requirements, security, accessibility and maintainability; distinguish verified defects from optional preferences; provide actionable findings and evaluate accepted/corrected/rejected suggestions without inventing runtime evidence.  
-**Output used:** Findings applied selectively after manual inspection and executable verification.  
-**Problems found:** Refer to the complete response and evaluation below.  
-**Changes made:** Refer to `docs/defect-log.md` and final regression output.  
-**Verification:** All available local checks; public/manual/teacher evidence remains pending.
+**Output used:** One High privacy finding, nested-route and localization gaps, verification-integrity and clean-install issues were inspected and corrected; CSP framing-header overstatement and unnecessary backend complexity were not introduced.  
+**Problems found:** Native no-JS form GET could serialize values; nested 404 URLs broke relative resources; two visible labels lacked translations; reusable server/result persistence and clean-directory setup needed hardening.  
+**Changes made:** Form is hidden with disabled named controls until successful initialization; locale failure is safe; 404 paths are root-relative with a nested-response regression; labels are localized; test server is always managed; run-specific JSON is archived; content tests create their output directory; 404 language-of-parts was added.  
+**Verification:** Full new content/browser run with archived machine-readable JSON; public/manual/teacher evidence remains pending.
 
 ## Exact prompt
 
@@ -131,6 +131,8 @@ External status is explicit throughout: no public HTTPS URL, teacher approval, s
 
 \pagebreak
 # Evaluation of agentic suggestions
+
+> Chronology note: the full 79-pass regression completed after AI-04/AI-05 corrections. AI-06 then inspected that code without a new run of its own; its findings led to a further security/localization/recovery revision and a new archived full regression described in this evaluation. Historical counts in each AI response are preserved as they were known to that reviewer, not edited retrospectively.
 
 The following record distinguishes acceptance from verification. “Accepted” means the recommendation was actually applied; “corrected” means a useful idea was changed to fit requirements or evidence; “rejected” means it was deliberately not applied, with a reason. Each entry points to source or executable checks rather than claiming that AI review proves correctness.
 

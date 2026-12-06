@@ -2,6 +2,8 @@ import { defineConfig } from "@playwright/test";
 import fs from "node:fs";
 
 fs.mkdirSync("docs/evidence", { recursive: true });
+const runId = process.env.TEST_RUN_ID || new Date().toISOString().replaceAll(":", "-");
+fs.mkdirSync("test-results/archive", { recursive: true });
 
 export default defineConfig({
   testDir: "./tests",
@@ -13,6 +15,7 @@ export default defineConfig({
   reporter: [
     ["list"],
     ["json", { outputFile: "test-results/playwright-results.json" }],
+    ["json", { outputFile: `test-results/archive/playwright-${runId}.json` }],
     ["html", { outputFolder: "playwright-report", open: "never" }]
   ],
   use: {
@@ -33,7 +36,7 @@ export default defineConfig({
   webServer: {
     command: "python3 -m http.server 4173 --bind 127.0.0.1",
     url: "http://127.0.0.1:4173",
-    reuseExistingServer: true,
+    reuseExistingServer: false,
     stdout: "ignore",
     stderr: "pipe",
     timeout: 15000

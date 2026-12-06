@@ -263,6 +263,25 @@ test("B-17 NFR-08: no-JS English content, navigation and direct email remain ava
   await expect(page.locator("#primary-navigation")).toBeVisible();
   await expect(page.locator("#direct-email")).toHaveAttribute("href", "mailto:k_yessimkhan@proton.me");
   await expect(page.locator(".noscript-note")).toContainText("complete English version");
+  await expect(page.locator("#contact-form")).toBeHidden();
+  await expect(page.locator("#contact-name")).toBeDisabled();
+  const submittedUrls = [];
+  page.on("request", (request) => submittedUrls.push(request.url()));
+  const nativeNavigation = page.waitForNavigation({ waitUntil: "domcontentloaded" });
+  const serialized = await page.evaluate(() => {
+    const form = document.querySelector("#contact-form");
+    form.elements.namedItem("name").value = "SensitiveNoJS";
+    form.elements.namedItem("email").value = "sensitive@example.com";
+    form.elements.namedItem("message").value = "This sensitive no-JS value must not be serialized.";
+    form.elements.namedItem("consent").checked = true;
+    const data = new URLSearchParams(new FormData(form)).toString();
+    form.requestSubmit();
+    return data;
+  });
+  await nativeNavigation;
+  expect(serialized).toBe("");
+  expect(page.url()).not.toContain("SensitiveNoJS");
+  expect(submittedUrls.every((url) => !url.includes("SensitiveNoJS") && !url.includes("sensitive%40example.com"))).toBe(true);
   await expectNoOverflow(page);
   await context.close();
 });
@@ -361,6 +380,15 @@ test("B-22 NFR-08: trilingual custom 404 recovery links activate the correct loc
     await expect(page.locator("h1")).toBeVisible();
     await expect(page).toHaveURL(new RegExp(`lang=${language}#home$`));
   }
+  await page.route("**/missing/nested/path", async (route) => {
+    await route.fulfill({ status: 404, path: "404.html", contentType: "text/html" });
+  });
+  const response = await page.goto("/missing/nested/path");
+  expect(response.status()).toBe(404);
+  await expect(page.locator("body")).toHaveCSS("background-color", "rgb(11, 17, 24)");
+  await page.locator('section[lang="ru"] a').click();
+  await expect(page).toHaveURL(/\/index\.html\?lang=ru#home$/);
+  await expect(page.locator("html")).toHaveAttribute("lang", "ru");
 });
 
 test("B-23 FR-08/NFR-03: keyboard mobile navigation closes the menu and focuses the target section", async ({ page }) => {
@@ -535,4 +563,20 @@ test("B-29 FR-10: exact 20 and 2000 character messages are accepted", async ({ p
     await expect(page.locator("#message-error")).toBeEmpty();
     expect(await page.evaluate(() => window.__draftHref)).not.toBe("");
   }
+});
+
+test("B-30 NFR-04/NFR-08: missing locale script preserves direct contact and disables the form safely", async ({ page }) => {
+  const errors = [];
+  page.on("pageerror", (error) => errors.push(error.message));
+  await page.setViewportSize({ width: 375, height: 812 });
+  await page.route("**/assets/js/content.js", (route) => route.abort());
+  await page.goto(basePath);
+  await expect(page.locator("h1")).toContainText("Backend systems.");
+  await expect(page.locator("#language-status")).toContainText("could not be loaded");
+  await expect(page.locator("#primary-navigation")).toBeVisible();
+  await expect(page.locator("#direct-email")).toBeVisible();
+  await expect(page.locator("#contact-form")).toBeHidden();
+  await expect(page.locator("#contact-name")).toBeDisabled();
+  await expect(page.locator(".form-submit")).toBeDisabled();
+  expect(errors).toEqual([]);
 });

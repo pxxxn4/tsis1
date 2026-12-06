@@ -12,3 +12,11 @@ playwright-report/
 .env.*
 !.env.example
 *.log
+
+# Generated submission/release artifacts (kept out of source history).
+04_Demo.txt
+NEXT_STEPS_RU.md
+02_Source.zip
+InfinityFree-release.zip
+SHA256SUMS.txt
+docs/git-log.txt
