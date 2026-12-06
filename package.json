@@ -1,0 +1,23 @@
+{
+  "name": "kuanysh-yessimkhan-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Trilingual personal portfolio for KBTU Software Engineering TSIS #01",
+  "type": "module",
+  "scripts": {
+    "serve": "python3 -m http.server 4173",
+    "test": "playwright test",
+    "test:chromium": "playwright test --project=chromium",
+    "test:update": "playwright test --update-snapshots",
+    "test:content": "node tests/content.test.js",
+    "docs": ".venv/bin/python scripts/build_documents.py",
+    "package": "python3 scripts/package_release.py"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.11.0",
+    "@playwright/test": "1.56.1"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  }
+}

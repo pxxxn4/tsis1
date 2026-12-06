@@ -260,6 +260,12 @@ Accessibility relies on native controls, a skip link, one H1 and orderly H2/H3 s
 
 {{TEST_SUMMARY}}
 
+![Implemented desktop English homepage](docs/evidence/desktop-viewport-en.png)
+
+![Implemented mobile Kazakh homepage](docs/evidence/mobile-viewport-kk.png)
+
+![Russian localized validation state](docs/evidence/contact-validation-form-ru.png)
+
 The exact environments, assertions and durations are in `test-results/content-results.json` and `test-results/playwright-results.json`. Screenshots and audit output are under `docs/evidence/`. Automated tests target a real static HTTP server, not a mocked DOM. Where external protocol launches are intercepted in a test, the report says so: detection of a generated `mailto:` is not verification of actual mail delivery.
 
 ## 6.2 Requirements and acceptance traceability

@@ -1,0 +1,10 @@
+{
+  "language": "kk",
+  "state": "desktop",
+  "violations": [],
+  "passes": 27,
+  "incomplete": [
+    "aria-prohibited-attr",
+    "color-contrast"
+  ]
+}
